@@ -325,7 +325,7 @@ export default {
         "<title>FlowMind Edge Gateway</title></head><body style='font-family:system-ui,sans-serif;background:#101620;color:#e6ebf2;padding:2rem;line-height:1.6'>",
         "<main style='max-width:720px;margin:0 auto'><h1>FlowMind Edge Gateway (Cloudflare Worker)</h1>",
         "<p>Endpoints: <code>GET /v1/health</code>, <code>GET /v1/brain</code>, <code>POST /v1/reflex/evaluate</code>, <code>POST /v1/reason</code>, <code>POST /webhook/github</code>.</p>",
-        "<p><a style='color:#8fa3ff' href='https://noetic-build.github.io/flowmind/'>Open Client Portal</a> &middot; <a style='color:#8fa3ff' href='https://github.com/noetic-build/flowmind'>GitHub Repository</a></p>",
+        "<p><a style='color:#8fa3ff' href='https://flowmind.noeticflux.com/'>Open Client Portal</a> &middot; <a style='color:#8fa3ff' href='https://github.com/noetic-build/flowmind'>GitHub Repository</a></p>",
         "</main></body></html>",
       ].join("");
       return new Response(html, {
