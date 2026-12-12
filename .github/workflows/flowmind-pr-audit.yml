@@ -1,0 +1,97 @@
+name: FlowMind Architectural PR Audit
+
+on:
+  pull_request:
+    branches: [main, master]
+  push:
+    branches: [main, master]
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: flowmind-pr-audit-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  invariant-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository (Full History for Conway Entropy & Firefighting Mining)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js (for ESLint & V8 JS/TS Gates)
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run FlowMind Invariant Audit
+        id: audit
+        uses: ./
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          tier: auto
+          dry-run: "true"
+          fail-on-gates: "true"
+          report-html: artifacts/flowmind-pr-audit.html
+          spec-out: artifacts/flowmind-spec.json
+          learn: "true"
+
+      - name: Upload Audit Artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: flowmind-audit-artifacts
+          path: |
+            artifacts/flowmind-pr-audit.html
+            artifacts/flowmind-spec.json
+            flowmind-result.json
+
+      - name: Post PR Audit Summary Comment
+        if: github.event_name == 'pull_request' && always()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+            if (!fs.existsSync("flowmind-result.json")) return;
+            const res = JSON.parse(fs.readFileSync("flowmind-result.json", "utf8"));
+            const gateLines = res.gates
+              .map(g => `| \`${g.gate_id}\` | ${g.gate_name} | **${g.status}** | ${g.details} |`)
+              .join("\n");
+            const body = [
+              `<!-- flowmind-pr-audit -->`,
+              `## FlowMind Architectural Audit (${res.task_id})`,
+              `- **Stage:** ${res.stage} | **Accredited Owner:** ${res.owner_credited}`,
+              `- **Modules:** ${res.modules_scanned} | **Call Boundaries:** ${res.call_boundaries} | **Cycles:** ${res.dependency_cycles.length} | **Conway Entropy H:** ${res.repo_author_entropy}`,
+              `- **Council Verdict:** ${res.winning_strategy}`,
+              ``,
+              `| Gate | Check | Status | Details |`,
+              `| --- | --- | --- | --- |`,
+              gateLines,
+            ].join("\n");
+
+            const { data: comments } = await github.rest.issues.listComments({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+            });
+            const existing = comments.find(c => c.body && c.body.includes("<!-- flowmind-pr-audit -->"));
+            if (existing) {
+              await github.rest.issues.updateComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                comment_id: existing.id,
+                body,
+              });
+            } else {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: context.issue.number,
+                body,
+              });
+            }

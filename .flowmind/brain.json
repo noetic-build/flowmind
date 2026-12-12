@@ -1,0 +1,157 @@
+{
+  "stage_label": "GEN_4_ACCREDITED",
+  "current_stage": 180,
+  "carriers": [
+    "gemma",
+    "claude",
+    "gpt",
+    "gemini"
+  ],
+  "invariants_verified_count": 93,
+  "fencing_token": 4915,
+  "credits": [
+    {
+      "name": "Cosmic Souls Of Sovereignty Inc.",
+      "author": "@new-world-arkitech",
+      "capability": "Genesis invariant reasoning engine, multi-agent dialectic consensus & GitHub Actions runner.",
+      "command_or_pattern": "flowmind . --repo-owner 'Cosmic Souls'",
+      "tags": [
+        "sovereignty",
+        "cognitive",
+        "brain",
+        "invariant"
+      ]
+    },
+    {
+      "name": "Martin Kleppmann",
+      "author": "Author, Designing Data-Intensive Applications",
+      "capability": "Monotonic fencing tokens that stop zombie agents from making split-brain changes.",
+      "command_or_pattern": "fencing_token >= max_accepted_token",
+      "tags": [
+        "distributed",
+        "consistency",
+        "state",
+        "bus"
+      ]
+    },
+    {
+      "name": "NetworkX project",
+      "author": "Aric Hagberg, Dan Schult, Pieter Swart",
+      "capability": "Directed AST call and dependency graphs, cycle detection, fan-in and fan-out metrics.",
+      "command_or_pattern": "nx.DiGraph()",
+      "tags": [
+        "graph",
+        "dag",
+        "topology",
+        "python"
+      ]
+    },
+    {
+      "name": "NATS.io and Derek Collison",
+      "author": "Synadia and CNCF",
+      "capability": "JetStream key-value buckets for asynchronous agent coordination.",
+      "command_or_pattern": "NATS JetStream KV + revision CAS",
+      "tags": [
+        "synadia",
+        "event",
+        "broker"
+      ]
+    },
+    {
+      "name": "Salvatore Sanfilippo (antirez)",
+      "author": "Creator of Redis",
+      "capability": "Sub-millisecond atomic compare-and-swap for bench swaps and shared ledgers.",
+      "command_or_pattern": "FLOWMIND_STATE_BUS_BACKEND=redis",
+      "tags": [
+        "redis",
+        "memory",
+        "cas"
+      ]
+    },
+    {
+      "name": "Firecracker team",
+      "author": "Amazon Web Services open source",
+      "capability": "Copy-on-write snapshots and roughly 28 ms rollback of failed stints over vsock.",
+      "command_or_pattern": "sandbox_provider = firecracker_vsock",
+      "tags": [
+        "microvm",
+        "aws",
+        "sandbox",
+        "isolation"
+      ]
+    },
+    {
+      "name": "Samuel Colvin and Pydantic",
+      "author": "Pydantic and FastAPI ecosystem",
+      "capability": "Strictly typed schemas for archaeology, verdicts and RFC 6902 directives.",
+      "command_or_pattern": "BaseModel + strict gates",
+      "tags": [
+        "validation",
+        "types",
+        "schema"
+      ]
+    },
+    {
+      "name": "Google Gemma team",
+      "author": "Google DeepMind",
+      "capability": "Compact 3B open weights that run locally through Ollama, vLLM or SGLang.",
+      "command_or_pattern": "flowmind --model-provider gemma",
+      "tags": [
+        "open",
+        "model",
+        "carrier",
+        "local"
+      ]
+    },
+    {
+      "name": "Mermaid.js team",
+      "author": "Knut Sveidqvist and community",
+      "capability": "Interactive architecture diagrams inside HTML audit reports.",
+      "command_or_pattern": "flowmind --report-html audit.html",
+      "tags": [
+        "diagrams",
+        "visual",
+        "dag"
+      ]
+    },
+    {
+      "name": "RFC 6902 authors",
+      "author": "Paul Bryan and Mark Nottingham (IETF)",
+      "capability": "Deterministic JSON Patch for atomic handoffs and timeout sync.",
+      "command_or_pattern": "{\"op\":\"replace\",\"path\":\"/ast/state\"}",
+      "tags": [
+        "json",
+        "patch",
+        "ietf",
+        "standard"
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "stage": 180,
+      "generation": "GEN_4_ACCREDITED",
+      "title": "Cognitive Brain & Deterministic Reflex Coach Baseline",
+      "repo": "new-world-arkitech/RepoRewards",
+      "summary": "Baseline cognitive ledger with 93+ codified invariants and 4 model carriers.",
+      "invariants_codified": [
+        "INV-001: Domain entities must not directly import storage adapters.",
+        "INV-002: State transitions must enforce monotonic CAS fencing tokens."
+      ],
+      "accredited_authors": [
+        "Cosmic Souls Of Sovereignty Inc.",
+        "Martin Kleppmann",
+        "NetworkX project",
+        "NATS.io and Derek Collison",
+        "Salvatore Sanfilippo (antirez)",
+        "Firecracker team",
+        "Samuel Colvin and Pydantic",
+        "Google Gemma team",
+        "Mermaid.js team",
+        "RFC 6902 authors"
+      ],
+      "timestamp": "2026-12-12T15:41:15.452611+00:00"
+    }
+  ],
+  "retrospectives": {}
+}

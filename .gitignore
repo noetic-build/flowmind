@@ -1,0 +1,89 @@
+# ==============================================================================
+# Secrets, Credentials, Keys & Environment Files (NEVER COMMIT)
+# ==============================================================================
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.jks
+*.keystore
+*.secret
+*.secrets
+secrets.*
+*credentials*.json
+*service-account*.json
+*service_account*.json
+id_rsa*
+id_ed25519*
+id_ecdsa*
+id_dsa*
+.npmrc
+.pypirc
+.netrc
+.git-credentials
+
+# ==============================================================================
+# Python Artifacts, Caches & Virtual Environments
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+.installed.cfg
+pip-wheel-metadata/
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# ==============================================================================
+# Node.js, TypeScript & Cloudflare Worker Local State
+# ==============================================================================
+node_modules/
+worker/node_modules/
+.wrangler/
+.cloudflare/
+*.tsbuildinfo
+
+# ==============================================================================
+# FlowMind Transient Runtime, Databases, Reports & Logs
+# ==============================================================================
+.flowmind/snapshots/
+.flowmind/*.db
+.flowmind/*.db-*
+.flowmind/*.tmp
+artifacts/
+scanned_repos/
+flowmind-result.json
+flowmind-audit.html
+flowmind-spec.json
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# ==============================================================================
+# OS & Editor Noise
+# ==============================================================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

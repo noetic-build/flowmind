@@ -1,0 +1,40 @@
+{
+  "$schema": "https://tr.designtokens.org/format/2025.10/schema.json",
+  "color": {
+    "background": {
+      "$type": "color",
+      "$value": "#101620",
+      "$description": "Primary dark surface canvas"
+    },
+    "surface": {
+      "$type": "color",
+      "$value": "#171F2B"
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#E6EBF2"
+    },
+    "accent": {
+      "$type": "color",
+      "$value": "#8FA3FF"
+    },
+    "ok": {
+      "$type": "color",
+      "$value": "#4FC3A1"
+    },
+    "bad": {
+      "$type": "color",
+      "$value": "#FF8A80"
+    }
+  },
+  "typography": {
+    "sans": {
+      "$type": "fontFamily",
+      "$value": ["Instrument Sans", "system-ui", "sans-serif"]
+    },
+    "mono": {
+      "$type": "fontFamily",
+      "$value": ["JetBrains Mono", "ui-monospace", "monospace"]
+    }
+  }
+}

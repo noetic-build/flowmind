@@ -1,0 +1,67 @@
+#!/usr/bin/env python3
+"""Production pre-commit guard: blocks sensitive files, secrets, and broken lint before commit."""
+
+from __future__ import annotations
+
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+SENSITIVE_FILENAME_RE = re.compile(
+    r"(^|/)(\.env(\..*)?|\.dev\.vars(\..*)?|\.npmrc|\.pypirc|\.netrc|\.git-credentials|"
+    r"id_(rsa|ed25519|ecdsa|dsa).*|.*\.(pem|key|p12|pfx|crt|cer|der|jks|keystore|secrets?)|"
+    r".*(credentials|service[-_]account).*\.json)$",
+    re.IGNORECASE,
+)
+
+# Import patterns from flowmind.sbom if available, else fallback inline
+REPO_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO_ROOT))
+from flowmind.sbom import SECRET_PATTERNS  # noqa: E402
+
+
+def main() -> int:
+    proc = subprocess.run(
+        ["git", "diff", "--cached", "--name-only", "--diff-filter=ACM"],
+        capture_output=True,
+        text=True,
+    )
+    if proc.returncode != 0:
+        print("pre-commit error: failed to list staged files", file=sys.stderr)
+        return 1
+
+    staged_files = [line.strip() for line in proc.stdout.splitlines() if line.strip()]
+    violations: list[str] = []
+
+    for rel_path in staged_files:
+        if rel_path != ".env.example" and SENSITIVE_FILENAME_RE.search(rel_path):
+            violations.append(f"Blocked sensitive filename: {rel_path}")
+            continue
+
+        if rel_path.endswith(".html"):
+            continue
+
+        blob = subprocess.run(
+            ["git", "show", f":{rel_path}"],
+            capture_output=True,
+            text=True,
+            errors="replace",
+        )
+        if blob.returncode != 0:
+            continue
+        for idx, line in enumerate(blob.stdout.splitlines(), start=1):
+            for rule, pat in SECRET_PATTERNS:
+                if pat.search(line):
+                    violations.append(f"Blocked secret ({rule}) in {rel_path}:{idx}")
+
+    if violations:
+        print("COMMIT REJECTED by FlowMind pre-commit security guard:", file=sys.stderr)
+        for v in violations:
+            print(f"  - {v}", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,6 @@
+# FlowMind Repository Ownership Boundaries (Layer 1 Governance)
+* @noetic-build @new-world-arkitech
+/flowmind/ @noetic-build
+/worker/ @noetic-build
+/.github/ @noetic-build
+/docs/decisions/ @noetic-build

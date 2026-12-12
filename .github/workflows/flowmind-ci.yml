@@ -1,0 +1,49 @@
+name: FlowMind Production CI (Python + ESLint + Cloudflare Worker)
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  test-and-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install FlowMind & Run Unit Tests
+        run: |
+          python -m pip install -e .
+          python -m unittest discover -s tests -v
+
+      - name: Install Worker DevDependencies & Run ESLint + TypeScript Check
+        working-directory: worker
+        run: |
+          npm install
+          npx tsc --noEmit
+          npm run lint
+
+      - name: Run FlowMind Self-Audit Gates, 9-Layer PRR & CycloneDX 1.6 SBOM
+        run: |
+          python -m flowmind.cli . --dry-run --fail-on-gates --no-learn --report-html artifacts/self_audit.html
+          python -m flowmind.cli . --sbom artifacts/bom.cdx.json --prr --risk-tier L2 --fail-on-gates
+
+      - name: Upload SBOM & Audit Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: flowmind-supply-chain-and-prr
+          path: |
+            artifacts/self_audit.html
+            artifacts/bom.cdx.json

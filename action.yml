@@ -1,0 +1,126 @@
+name: "FlowMind Architectural Audit & Cognitive Accreditation"
+description: "Run FlowMind Gen 0-4 AST/Git archaeology, 4-persona Deliberation Council, ESLint & Python production gates, and owner accreditation."
+author: "Cosmic Souls Of Sovereignty Inc. (@new-world-arkitech)"
+
+inputs:
+  github-token:
+    description: "GitHub token for repository metadata and PR comments"
+    required: false
+    default: ""
+  target:
+    description: "Target repository path to scan"
+    required: false
+    default: "."
+  repo-owner:
+    description: "Explicit repository owner/maintainer to credit (auto-discovered from git remote if omitted)"
+    required: false
+    default: ""
+  tier:
+    description: "Execution tier (auto, 1, 2, 3)"
+    required: false
+    default: "auto"
+  dry-run:
+    description: "Audit without mutating repository files"
+    required: false
+    default: "true"
+  fail-on-gates:
+    description: "Fail the action step if any verification gate fails"
+    required: false
+    default: "true"
+  model-provider:
+    description: "Model carrier (auto, heuristic, gemma, claude, gpt, gemini, cloudflare)"
+    required: false
+    default: "auto"
+  report-html:
+    description: "Output path for interactive Mermaid.js HTML audit report"
+    required: false
+    default: "flowmind-audit.html"
+  spec-out:
+    description: "Output path for TaskDirectiveSpec JSON"
+    required: false
+    default: "flowmind-spec.json"
+  learn:
+    description: "Record learned invariants and owner credit into Cognitive Brain"
+    required: false
+    default: "true"
+  evolution-ledger:
+    description: "Optional path to MODEL_EVOLUTION.md ledger to append owner credit"
+    required: false
+    default: ""
+
+outputs:
+  result-json:
+    description: "Path to FlowMind audit JSON summary"
+    value: ${{ steps.run_flowmind.outputs.result_json }}
+  report-path:
+    description: "Path to generated HTML audit report"
+    value: ${{ inputs.report-html }}
+  all-gates-passed:
+    description: "Whether all verification gates passed"
+    value: ${{ steps.run_flowmind.outputs.all_gates_passed }}
+
+runs:
+  using: "composite"
+  steps:
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+
+    - name: Install FlowMind dependencies
+      shell: bash
+      run: |
+        python -m pip install --upgrade pip
+        python -m pip install -e "${{ github.action_path }}"
+
+    - name: Run FlowMind Pipeline
+      id: run_flowmind
+      shell: bash
+      env:
+        FLOWMIND_ACTION_TARGET: ${{ inputs.target }}
+        FLOWMIND_REPO_OWNER: ${{ inputs.repo-owner }}
+        FLOWMIND_TIER: ${{ inputs.tier }}
+        FLOWMIND_DRY_RUN: ${{ inputs.dry-run }}
+        FLOWMIND_FAIL_ON_GATES: ${{ inputs.fail-on-gates }}
+        FLOWMIND_MODEL_PROVIDER: ${{ inputs.model-provider }}
+        FLOWMIND_REPORT_HTML: ${{ inputs.report-html }}
+        FLOWMIND_SPEC_OUT: ${{ inputs.spec-out }}
+        FLOWMIND_LEARN: ${{ inputs.learn }}
+        FLOWMIND_LEDGER: ${{ inputs.evolution-ledger }}
+      run: |
+        ARGS=(
+          "${FLOWMIND_ACTION_TARGET}"
+          "--tier" "${FLOWMIND_TIER}"
+          "--model-provider" "${FLOWMIND_MODEL_PROVIDER}"
+          "--report-html" "${FLOWMIND_REPORT_HTML}"
+          "--spec-out" "${FLOWMIND_SPEC_OUT}"
+          "--json"
+        )
+        if [ -n "${FLOWMIND_REPO_OWNER}" ]; then
+          ARGS+=("--repo-owner" "${FLOWMIND_REPO_OWNER}")
+        fi
+        if [ "${FLOWMIND_DRY_RUN}" = "true" ]; then
+          ARGS+=("--dry-run")
+        else
+          ARGS+=("--apply")
+        fi
+        if [ "${FLOWMIND_LEARN}" = "false" ]; then
+          ARGS+=("--no-learn")
+        fi
+        if [ -n "${FLOWMIND_LEDGER}" ]; then
+          ARGS+=("--evolution-ledger" "${FLOWMIND_LEDGER}")
+        fi
+        if [ "${FLOWMIND_FAIL_ON_GATES}" = "true" ]; then
+          ARGS+=("--fail-on-gates")
+        fi
+
+        set +e
+        python -m flowmind.cli "${ARGS[@]}" > flowmind-result.json
+        EXIT_CODE=$?
+        set -e
+
+        cat flowmind-result.json
+        PASSED=$(python -c "import json; print(str(json.load(open('flowmind-result.json'))['all_gates_passed']).lower())")
+        echo "result_json=flowmind-result.json" >> "$GITHUB_OUTPUT"
+        echo "all_gates_passed=${PASSED}" >> "$GITHUB_OUTPUT"
+        exit $EXIT_CODE

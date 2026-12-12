@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flowmind"
+version = "1.180.0"
+description = "FlowMind: Autonomous Multi-Agent Cognitive Engine, Zero-LLM Coach, and Invariant-Guarded Refactoring"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+full = [
+    "networkx>=3.0",
+    "rich>=13.0",
+    "redis>=5.0",
+    "nats-py>=2.6",
+    "jsonpatch>=1.33",
+]
+
+[project.scripts]
+flowmind = "flowmind.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["flowmind*"]

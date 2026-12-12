@@ -1,0 +1,106 @@
+name: FlowMind Cognitive Learning & Owner Accreditation
+
+on:
+  schedule:
+    - cron: "0 3 * * 1" # Weekly autonomous cognitive learning run
+  workflow_dispatch:
+    inputs:
+      repositories:
+        description: "JSON array of owner/repo slugs to scan, learn from, and credit"
+        required: true
+        default: '["pallets/flask", "psf/requests", "karpathy/nanoGPT"]'
+      commit_ledger:
+        description: "Commit updated MODEL_EVOLUTION.md & .flowmind/brain.json back to repo"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  discover-and-learn:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout FlowMind Workspace
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install FlowMind
+        run: python -m pip install -e .
+
+      - name: Scan Repositories, Learn Invariants & Credit Owners
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TARGET_REPOS: ${{ github.event.inputs.repositories || '["pallets/flask", "psf/requests", "karpathy/nanoGPT"]' }}
+        run: |
+          mkdir -p scanned_repos artifacts/learned_audits
+          python - <<'PY'
+          import json
+          import os
+          import subprocess
+          import urllib.request
+          from pathlib import Path
+          from flowmind.engine import run_flowmind_pipeline
+
+          repos = json.loads(os.environ["TARGET_REPOS"])
+          token = os.environ.get("GH_TOKEN", "")
+          brain_path = Path(".flowmind/brain.json")
+          ledger_path = Path("MODEL_EVOLUTION.md")
+
+          for slug in repos:
+              owner, name = slug.split("/", 1)
+              credit_label = f"@{owner}"
+              try:
+                  req = urllib.request.Request(
+                      f"https://api.github.com/repos/{slug}",
+                      headers={"Accept": "application/vnd.github+json", **({"Authorization": f"Bearer {token}"} if token else {})},
+                  )
+                  with urllib.request.urlopen(req, timeout=15) as resp:
+                      meta = json.loads(resp.read().decode("utf-8"))
+                      license_id = (meta.get("license") or {}).get("spdx_id") or "OSS"
+                      credit_label = f"{owner} ({license_id})"
+              except Exception:
+                  pass
+
+              clone_dir = Path("scanned_repos") / f"{owner}__{name}"
+              subprocess.run(
+                  ["git", "clone", "--depth", "50", f"https://github.com/{slug}.git", str(clone_dir)],
+                  check=True,
+              )
+              res = run_flowmind_pipeline(
+                  clone_dir,
+                  repo_owner=credit_label,
+                  dry_run=True,
+                  learn=True,
+                  brain_path=brain_path,
+                  evolution_ledger_path=ledger_path,
+                  report_html=f"artifacts/learned_audits/{owner}_{name}_audit.html",
+                  run_tests=False,
+              )
+              print(f"Learned Stage {res.stage.stage} from {slug} -> credited {credit_label}")
+          PY
+
+      - name: Upload Learned HTML Audit Reports & Brain Snapshot
+        uses: actions/upload-artifact@v4
+        with:
+          name: flowmind-learned-evolution
+          path: |
+            artifacts/learned_audits/
+            .flowmind/brain.json
+            MODEL_EVOLUTION.md
+
+      - name: Commit Cognitive Brain & MODEL_EVOLUTION.md Accreditation Updates
+        if: github.event.inputs.commit_ledger == 'true'
+        run: |
+          git config user.name "flowmind-cognitive-bot"
+          git config user.email "flowmind-bot@users.noreply.github.com"
+          git add .flowmind/brain.json MODEL_EVOLUTION.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(brain): record learned invariants and owner accreditations"
+            git push
+          fi
