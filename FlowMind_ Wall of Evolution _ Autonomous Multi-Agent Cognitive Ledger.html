@@ -1,1487 +1,260 @@
 <!DOCTYPE html>
-<!-- saved from url=(0058)https://flowmind-webhook-gateway.evl-arkitech.workers.dev/ -->
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>FlowMind: Wall of Evolution | Autonomous Multi-Agent Cognitive Ledger</title>
-<meta name="description" content="A publicly auditable ledger of cognitive model evolution stages, architectural capability leaps, and accredited open-source creators.">
-<meta property="og:title" content="FlowMind: Wall of Evolution">
-<meta property="og:description" content="A publicly auditable ledger of cognitive model evolution stages, architectural capability leaps, and accredited repository maintainers.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://new-world-arkitech.github.io/RepoRewards/">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="FlowMind: Wall of Evolution">
-<meta name="twitter:description" content="Autonomous multi-agent flow archaeology, invariant deliberation council, and cognitive brain lineage.">
-<link rel="icon" href="data:image/svg+xml,&lt;svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22&gt;&lt;text y=%22.9em%22 font-size=%2290%22&gt;%F0%9F%A7%A0&lt;/text&gt;&lt;/svg&gt;">
-<link rel="preconnect" href="https://fonts.googleapis.com/">
-<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
-<link href="./FlowMind_ Wall of Evolution _ Autonomous Multi-Agent Cognitive Ledger_files/css2" rel="stylesheet">
-<style>
-:root{--bg:#F3F5F2;--surface:#fff;--ink:#16202E;--muted:#5B6675;--line:#D5DBD3;--accent:#2744E8;--on-accent:#fff;--ok:#17795E;--bad:#B8322A;--code:#E8ECE6;--chart-grid:#E0E5DD;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101620;--surface:#171F2B;--ink:#E6EBF2;--muted:#9AA6B6;--line:#2A3443;--accent:#8FA3FF;--on-accent:#101620;--ok:#4FC3A1;--bad:#FF8A80;--code:#0C121A;--chart-grid:#1E2736}}
-:root[data-theme="dark"]{--bg:#101620;--surface:#171F2B;--ink:#E6EBF2;--muted:#9AA6B6;--line:#2A3443;--accent:#8FA3FF;--on-accent:#101620;--ok:#4FC3A1;--bad:#FF8A80;--code:#0C121A;--chart-grid:#1E2736}
-*,*::before,*::after{box-sizing:inherit}
-html{scroll-behavior:smooth;scroll-padding-top:calc(5rem + env(safe-area-inset-top,0px))}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 "Instrument Sans",system-ui,sans-serif}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
-h1,h2,h3,h4{font-family:"Bricolage Grotesque","Instrument Sans",sans-serif;line-height:1.1;margin:0;letter-spacing:-.02em}
-code,pre,.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;gap:1.5rem;height:3.5rem}
-.logo{font:800 1.15rem "Bricolage Grotesque",sans-serif;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:.5rem}
-.logo-badge{font-size:.7rem;font-weight:600;padding:.2rem .45rem;border-radius:4px;background:var(--accent);color:var(--on-accent);letter-spacing:0}
-nav{display:flex;gap:1.25rem;font-size:.9rem}
-nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--ink)}
-@media(max-width:820px){nav{display:none}}
-.btn{font:500 .9rem "Instrument Sans",sans-serif;padding:.55rem 1rem;border-radius:6px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem;transition:border-color .15s}
-.btn:hover{border-color:var(--ink)}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-.btn.sm{padding:.35rem .7rem;font-size:.8rem}
-.btn.danger{border-color:var(--bad);color:var(--bad)}
-.btn.danger:hover{background:var(--bad);color:#fff}
-.hero{padding:5rem 0 3rem}
-h1{font-size:clamp(2.6rem,7vw,5rem);font-weight:800;max-width:14ch}
-.lede{font-size:1.15rem;color:var(--muted);max-width:56ch;margin:1.5rem 0 2rem}
-.actions{display:flex;flex-wrap:wrap;gap:.75rem}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:3.5rem 0 0;border-top:2px solid var(--ink)}
-.stats div{padding:1rem 1rem 0 0}
-.stats dt{font:700 2rem/1 "Bricolage Grotesque",sans-serif}
-.stats dd{margin:.35rem 0 0;font-size:.85rem;color:var(--muted)}
-section{padding:4.5rem 0;border-top:1px solid var(--line)}
-h2{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:700;max-width:22ch}
-.intro{color:var(--muted);max-width:60ch;margin:.9rem 0 2.5rem}
-
-/* Live Telemetry Styles */
-.telemetry-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:2rem}
-.live-pill{display:inline-flex;align-items:center;gap:.55rem;background:var(--surface);border:1px solid var(--line);padding:.4rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600}
-.pulse-dot{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 rgba(23,121,94,.4);animation:pulse-green 1.8s infinite}
-.pulse-dot.trip{background:var(--bad);animation:pulse-red 1s infinite}
-@keyframes pulse-green{0%{box-shadow:0 0 0 0 rgba(23,121,94,.7)}70%{box-shadow:0 0 0 9px rgba(23,121,94,0)}100%{box-shadow:0 0 0 0 rgba(23,121,94,0)}}
-@keyframes pulse-red{0%{box-shadow:0 0 0 0 rgba(184,50,42,.8)}70%{box-shadow:0 0 0 10px rgba(184,50,42,0)}100%{box-shadow:0 0 0 0 rgba(184,50,42,0)}}
-
-.hud-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;margin-bottom:1.5rem}
-.hud-card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.15rem;position:relative}
-.hud-card.alert{border-color:var(--bad);background:rgba(184,50,42,.03)}
-.hud-label{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:.35rem;display:flex;justify-content:space-between}
-.hud-val{font:800 2.2rem/1 "Bricolage Grotesque",sans-serif;color:var(--ink);margin-bottom:.5rem}
-.hud-val.ok{color:var(--ok)}
-.hud-val.bad{color:var(--bad)}
-.hud-sub{font-size:.78rem;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
-.hud-bar{height:4px;background:var(--code);border-radius:2px;overflow:hidden;margin-top:.4rem}
-.hud-bar i{display:block;height:100%;background:var(--accent);transition:width .3s}
-.hud-bar.health i{background:var(--ok)}
-.hud-card.alert .hud-bar.health i{background:var(--bad)}
-
-.telemetry-viz{display:grid;grid-template-columns:1.5fr 1fr;gap:1.5rem;margin-bottom:1.5rem}
-@media(max-width:860px){.telemetry-viz{grid-template-columns:1fr}}
-.chart-box{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.25rem}
-.chart-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;font-size:.85rem}
-.canvas-wrap{width:100%;height:180px;position:relative}
-canvas{width:100%!important;height:100%!important;display:block}
-
-.terminal-box{background:var(--code);border:1px solid var(--line);border-radius:8px;padding:1rem;display:flex;flex-direction:column}
-.terminal-head{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;padding-bottom:.65rem;border-bottom:1px solid var(--line);margin-bottom:.65rem}
-.terminal-logs{font-family:"JetBrains Mono",monospace;font-size:.76rem;line-height:1.55;height:180px;overflow-y:auto;display:flex;flex-direction:column;gap:.35rem}
-.log-line{word-break:break-word}
-.log-line .ts{color:var(--muted);margin-right:.4rem}
-.log-line .tag{font-weight:600;padding:.1rem .3rem;border-radius:3px;font-size:.7rem;margin-right:.3rem}
-.tag-coach{background:rgba(39,68,232,.12);color:var(--accent)}
-.tag-ok{background:rgba(23,121,94,.12);color:var(--ok)}
-.tag-swap{background:rgba(184,50,42,.15);color:var(--bad)}
-.tag-state{background:rgba(100,100,100,.15);color:var(--ink)}
-
-.chaos-deck{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.15rem;display:flex;flex-wrap:wrap;align-items:center;gap:1rem;justify-content:space-between}
-.chaos-actions{display:flex;flex-wrap:wrap;gap:.5rem}
-
-/* Existing Sections */
-.gen{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem 2rem;padding:1.75rem 0;border-top:1px solid var(--line)}
-.gen:last-child{border-bottom:1px solid var(--line)}
-.gen .n{font:800 2.6rem/1 "Bricolage Grotesque",sans-serif;color:var(--accent)}
-.gen h3{font-size:1.35rem;margin-bottom:.5rem}
-.gen p{margin:0 0 .75rem;max-width:62ch}
-.built{font-size:.88rem;color:var(--muted)}.built b{color:var(--ink);font-weight:600}
-@media(max-width:600px){.gen{grid-template-columns:1fr}}
-.search{width:100%;max-width:24rem;padding:.65rem .9rem;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);font:inherit;margin-bottom:1.5rem}
-.ledger{list-style:none;margin:0;padding:0}
-.ledger li{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:.5rem 2rem;padding:1.15rem 0;border-top:1px solid var(--line);align-items:start}
-.ledger h3{font-size:1.1rem}
-.ledger .who{font-size:.85rem;color:var(--muted)}
-.ledger code{font-size:.78rem;background:var(--code);padding:.35rem .55rem;border-radius:4px;word-break:break-word;display:inline-block}
-.empty{padding:1.5rem 0;color:var(--muted)}
-@media(max-width:760px){.ledger li{grid-template-columns:1fr}}
-.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
-.tabs button{font:500 .95rem "Instrument Sans",sans-serif;padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
-.tabs button[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.persona{display:grid;grid-template-columns:1.2fr 1fr;gap:2.5rem}
-@media(max-width:760px){.persona{grid-template-columns:1fr}}
-.persona h3{font-size:1.8rem}
-.role{color:var(--accent);font-weight:600;margin:.4rem 0 1rem}
-blockquote{margin:1.25rem 0 0;padding-left:1rem;border-left:3px solid var(--accent);color:var(--muted)}
-.trait{margin-bottom:1rem;font-size:.9rem}
-.trait div{display:flex;justify-content:space-between;margin-bottom:.3rem}
-.bar{height:6px;background:var(--code);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}
-
-.sim{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
-@media(max-width:760px){.sim{grid-template-columns:1fr}}
-.ctl{margin-bottom:1.4rem}
-.ctl label{display:flex;justify-content:space-between;font-weight:600;font-size:.95rem}
-.ctl input{width:100%;accent-color:var(--accent);margin:.4rem 0 .1rem}
-.ctl small{color:var(--muted)}
-.formula{font-size:.85rem;background:var(--code);padding:.6rem .8rem;border-radius:4px;display:inline-block;margin-bottom:2rem}
-.score{font:800 4.5rem/1 "Bricolage Grotesque",sans-serif;color:var(--ok)}
-.trip .score{color:var(--bad)}
-.gauge{position:relative;height:10px;background:var(--code);border-radius:5px;margin:1rem 0 .4rem}
-.gauge i{display:block;height:100%;border-radius:5px;background:var(--ok);transition:width .2s}
-.trip .gauge i{background:var(--bad)}
-.gauge b{position:absolute;left:50%;top:-5px;bottom:-5px;width:2px;background:var(--ink)}
-.status{font-weight:600;margin:1.25rem 0}
-.steps{list-style:none;padding:0;margin:0}
-.steps li{padding:.55rem 0 .55rem 1.6rem;border-top:1px solid var(--line);position:relative;color:var(--muted);font-size:.92rem}
-.steps li::before{content:"";position:absolute;left:0;top:1rem;width:.7rem;height:.7rem;border-radius:50%;border:2px solid var(--line)}
-.trip .steps li{color:var(--ink)}.trip .steps li::before{background:var(--bad);border-color:var(--bad)}
-
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem}
-pre{margin:0;background:var(--code);padding:1.25rem;border-radius:8px;overflow-x:auto;font-size:.82rem;line-height:1.6;max-height:30rem}
-.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem}
-.tools h3{font-size:1.15rem;margin-bottom:.4rem}
-.tools p{margin:0 0 .8rem;color:var(--muted);font-size:.93rem}
-.tools code{font-size:.78rem;background:var(--code);padding:.3rem .5rem;border-radius:4px;display:inline-block;word-break:break-word}
-.deploy{display:grid;grid-template-columns:1.2fr 1fr;gap:2.5rem;align-items:center}
-@media(max-width:760px){.deploy{grid-template-columns:1fr}}
-
-.corporate-box{padding:1.5rem;background:var(--surface);border:1px solid var(--line);border-radius:8px;margin-top:2rem;display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
-@media(max-width:760px){.corporate-box{grid-template-columns:1fr}}
-.corporate-box h4{font-size:1.05rem;margin:0 0 .5rem;color:var(--ink)}
-.corporate-box p{margin:0;font-size:.88rem;color:var(--muted);line-height:1.6}
-.corporate-box a{color:var(--accent);text-decoration:none}
-.corporate-box a:hover{text-decoration:underline}
-footer{padding:3rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
-footer .wrap{display:flex;flex-direction:column;gap:1.5rem}
-.footer-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;align-items:center}
-dialog{border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);max-width:38rem;width:calc(100% - 2rem);padding:1.75rem}
-dialog::backdrop{background:rgba(10,15,25,.6)}
-dialog h3{font-size:1.4rem;margin-bottom:.25rem}
-dialog ul{list-style:none;padding:0;margin:1.25rem 0}
-dialog li{padding:.7rem 0;border-top:1px solid var(--line);font-size:.92rem}
-dialog li span{display:block;color:var(--muted);font-size:.84rem}
-#toast{position:fixed;left:50%;bottom:calc(1.5rem + env(safe-area-inset-bottom,0px));transform:translate(-50%,200%);background:var(--ink);color:var(--bg);padding:.65rem 1.1rem;border-radius:6px;font-size:.9rem;transition:transform .25s;z-index:40}
-#toast.show{transform:translate(-50%,0)}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-</style>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>FlowMind | Autonomous Multi-Agent Cognitive Engine &amp; 9-Layer PRR</title>
+  <meta name="description" content="FlowMind: Repository archaeology, 4-persona Deliberation Council, Deterministic Reflex Coach, 7 production gates, 9-layer PRR, Cloudflare Worker edge gateway, and CycloneDX 1.6 SBOM.">
+  <meta property="og:title" content="FlowMind | Autonomous Multi-Agent Cognitive Engine">
+  <meta property="og:description" content="Invariant-guarded multi-agent software archaeology, deliberation, and 9-layer Production Readiness Review.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/noetic-build/flowmind">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script src="./assets/app.js" defer></script>
 </head>
 <body>
-<header><div class="wrap">
-  <a class="logo" href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/#top">
-    <span>FlowMind</span>
-    <span class="logo-badge">Wall of Evolution</span>
-  </a>
-  <nav aria-label="Sections">
-    <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/#telemetry">Live Telemetry</a>
-    <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/#lineage">Lineage</a>
-    <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/#credits">Credits</a>
-    <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/#council">Council</a>
-    <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/#simulator">Simulator</a>
-    <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/#spec">Spec</a>
-    <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/#audits">Live Audits</a>
-    <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/#retrospective">What We Learned</a>
-    <a href="https://github.com/new-world-arkitech/RepoRewards/blob/main/MODEL_EVOLUTION.md" target="_blank" rel="noopener">Evolution Ledger</a>
-    <a href="https://github.com/new-world-arkitech/RepoRewards" target="_blank" rel="noopener">GitHub</a>
-  </nav>
-  <button class="btn" id="brainBtn">Inspect brain</button>
-</div></header>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
-<main id="top">
-<div class="wrap hero">
-  <h1>FlowMind is built on other people’s work.</h1>
-  <p class="lede">FlowMind is a multi-agent engine that debates a codebase, writes strictly typed directives, and refactors code under guard. This page traces how it evolved and who made each capability possible.</p>
-  <div class="actions">
-    <a class="btn primary" href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/#telemetry">Live Telemetry HUD</a>
-    <a class="btn" href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/#credits">See the credits</a>
-    <a class="btn" href="https://github.com/new-world-arkitech/RepoRewards/blob/main/MODEL_EVOLUTION.md" target="_blank" rel="noopener">Read MODEL_EVOLUTION.md</a>
-    <button class="btn" id="ciBtn">Copy CI workflow</button>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">
+      <span>FlowMind</span>
+      <span class="logo-badge">Cognitive Ledger</span>
+    </a>
+    <nav aria-label="Primary sections">
+      <a href="#telemetry">Reflex Telemetry</a>
+      <a href="#prr">9-Layer PRR</a>
+      <a href="#lineage">Lineage</a>
+      <a href="#credits">Credits</a>
+      <a href="#council">Council</a>
+      <a href="#simulator">Sandbox</a>
+      <a href="#spec">Spec</a>
+      <a href="https://github.com/noetic-build/flowmind/actions" target="_blank" rel="noopener">Actions CI</a>
+      <a href="https://github.com/noetic-build/flowmind" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+    <button class="btn" id="brainBtn" type="button">Inspect brain</button>
   </div>
-  <dl class="stats">
-    <div><dt>180</dt><dd>Evolution Stages</dd></div>
-    <div><dt>93+</dt><dd>Codified invariants</dd></div>
-    <div><dt>33+</dt><dd>Repositories credited</dd></div>
-    <div><dt>4</dt><dd>Model carriers: Gemma, Claude, GPT, Gemini</dd></div>
-    <div><dt>~28 ms</dt><dd>Stint rollback</dd></div>
-  </dl>
-</div>
+</header>
 
-<!-- LIVE TELEMETRY SECTION -->
-<section id="telemetry"><div class="wrap">
-  <div class="telemetry-header">
-    <div>
-      <h2>Zero-LLM Coach Live Telemetry</h2>
-      <p class="intro" style="margin-bottom:0">Deterministic microsecond reflex loop running after every turn. Monitors agent health, enforces Kleppmann CAS fencing, and executes sub-28ms warm roster substitutions.</p>
+<main id="main-content">
+  <div id="top" class="wrap hero">
+    <h1>Invariant-guarded multi-agent engineering.</h1>
+    <p class="lede">FlowMind mines AST call graphs and Git history, convenes a 4-persona Deliberation Council, compiles schema-checked directives, enforces 7 production gates and a 9-layer PRR check under snapshot rollback, and credits every repository owner.</p>
+    <div class="actions">
+      <a class="btn primary" href="#telemetry">Live Reflex Telemetry</a>
+      <a class="btn" href="#prr">9-Layer PRR Matrix</a>
+      <a class="btn" href="https://github.com/noetic-build/flowmind" target="_blank" rel="noopener">View on GitHub</a>
+      <a class="btn" href="https://github.com/noetic-build/flowmind/actions" target="_blank" rel="noopener">Live CI Runs</a>
     </div>
-    <div style="display:flex;align-items:center;gap:.5rem;flex-wrap:wrap">
-      <button class="btn sm" id="connectLocalBtn" style="font-size:.75rem">🔌 Connect Engine</button>
-      <div class="live-pill" id="livePill">
-        <div class="pulse-dot" id="liveDot"></div>
-        <span id="liveStatusText">LIVE REFLEX STREAM</span>
-      </div>
-    </div>
+    <dl class="stats">
+      <div><dt>9 / 9</dt><dd>PRR Layers Passed (ASVS L2)</dd></div>
+      <div><dt>7</dt><dd>Automated Code &amp; ESLint Gates</dd></div>
+      <div><dt>5</dt><dd>Carriers: Gemma, Claude, GPT, Gemini, Cloudflare AI</dd></div>
+      <div><dt>CDX 1.6</dt><dd>Signed SBOM &amp; Pre-Commit Guard</dd></div>
+    </dl>
   </div>
 
-  <div class="formula mono">S_health = 0.40(S_rep) + 0.35(S_stag) + 0.25(S_cycle) · Threshold = 0.50 · Stint Limit = 15</div>
+  <section id="telemetry">
+    <div class="wrap">
+      <div class="telemetry-header">
+        <div>
+          <h2>Deterministic Reflex Coach Telemetry</h2>
+          <p class="intro" style="margin-bottom:0">Microsecond post-turn reflex loop monitoring action repetition, Ruzicka Bigram Jaccard stagnation, and target oscillation, backed by Kleppmann CAS fencing and CoW rollback.</p>
+        </div>
+        <div class="endpoint-bar">
+          <label for="engineUrlInput" class="skip-link">Engine URL</label>
+          <input id="engineUrlInput" class="endpoint-input mono" type="url" value="http://127.0.0.1:8000" aria-label="FlowMind engine or Cloudflare Worker URL">
+          <button class="btn sm" id="connectLocalBtn" type="button">Connect Engine</button>
+          <div class="live-pill">
+            <div class="pulse-dot" id="liveDot"></div>
+            <span id="liveStatusText">BROWSER SIMULATION</span>
+          </div>
+        </div>
+      </div>
 
-  <!-- HUD METRIC CARDS -->
-  <div class="hud-grid">
-    <div class="hud-card" id="cardHealth">
-      <div class="hud-label"><span>Composite S_health</span><span id="hudBadge" class="mono" style="color: var(--ok);">NOMINAL</span></div>
-      <div class="hud-val ok" id="hudHealth">0.968</div>
-      <div class="hud-sub"><span>Reflex decision</span><span id="hudDecision" class="mono" style="color: var(--ok);">RETAIN PLAYER</span></div>
-      <div class="hud-bar health"><i id="barHealth" style="width: 96.83%;"></i></div>
-    </div>
+      <div class="formula mono">S_health = 0.40(S_rep) + 0.35(S_stag) + 0.25(S_cycle) &middot; Cutoff = 0.50 + Single-Axis Guardrails &middot; Stint Cap = 15</div>
 
-    <div class="hud-card">
-      <div class="hud-label"><span>Tool Repetition (S_rep)</span><span class="mono">Window: 10</span></div>
-      <div class="hud-val" id="hudRep">1.000</div>
-      <div class="hud-sub"><span>Hash collisions</span><span id="hudRepColl" class="mono">0 collisions</span></div>
-      <div class="hud-bar"><i id="barRep" style="width:100%"></i></div>
-    </div>
+      <div class="hud-grid">
+        <div class="hud-card" id="cardHealth">
+          <div class="hud-label"><span>Composite S_health</span><span id="hudBadge" class="mono">NOMINAL</span></div>
+          <div class="hud-val ok" id="hudHealth">0.979</div>
+          <div class="hud-sub"><span>Reflex decision</span><span id="hudDecision" class="mono">RETAIN PLAYER</span></div>
+          <div class="hud-bar health"><i id="barHealth" style="width:97.9%"></i></div>
+        </div>
 
-    <div class="hud-card">
-      <div class="hud-label"><span>Thought Stagnation (S_stag)</span><span class="mono">Bigram Jaccard</span></div>
-      <div class="hud-val" id="hudStag">0.910</div>
-      <div class="hud-sub"><span>Similarity score</span><span id="hudStagSim" class="mono">PASS (&lt;0.85)</span></div>
-      <div class="hud-bar"><i id="barStag" style="width: 90.9545%;"></i></div>
-    </div>
+        <div class="hud-card">
+          <div class="hud-label"><span>Tool Repetition (S_rep)</span><span class="mono">Window: 10</span></div>
+          <div class="hud-val" id="hudRep">1.000</div>
+          <div class="hud-sub"><span>Hash collisions</span><span id="hudRepColl" class="mono">0 collisions</span></div>
+          <div class="hud-bar"><i id="barRep" style="width:100%"></i></div>
+        </div>
 
-    <div class="hud-card">
-      <div class="hud-label"><span>Active Stint / Fencing</span><span class="mono" id="hudPlayer">Coder-Beta</span></div>
-      <div class="hud-val" id="hudFencing">#4903</div>
-      <div class="hud-sub"><span>Stint step progress</span><span id="hudStintSteps" class="mono">Step 10 / 15</span></div>
-      <div class="hud-bar"><i id="barStint" style="width: 66.6667%;"></i></div>
-    </div>
-  </div>
+        <div class="hud-card">
+          <div class="hud-label"><span>Thought Stagnation (S_stag)</span><span class="mono">Ruzicka Jaccard</span></div>
+          <div class="hud-val" id="hudStag">0.940</div>
+          <div class="hud-sub"><span>Similarity cutoff</span><span id="hudStagSim" class="mono">PASS (&lt;0.85)</span></div>
+          <div class="hud-bar"><i id="barStag" style="width:94%"></i></div>
+        </div>
 
-  <!-- LIVE CHART & STREAM TERMINAL -->
-  <div class="telemetry-viz">
-    <div class="chart-box">
-      <div class="chart-head">
-        <b>S_health Real-Time Trajectory (Last 30 Turns)</b>
-        <span class="mono" style="color:var(--muted);font-size:.78rem">Swap cutoff: 0.50</span>
+        <div class="hud-card">
+          <div class="hud-label"><span>Active Stint / Fencing</span><span class="mono" id="hudPlayer">Coder-Alpha</span></div>
+          <div class="hud-val" id="hudFencing">#4902</div>
+          <div class="hud-sub"><span>Stint progress</span><span id="hudStintSteps" class="mono">Step 6 / 15</span></div>
+          <div class="hud-bar"><i id="barStint" style="width:40%"></i></div>
+        </div>
       </div>
-      <div class="canvas-wrap">
-        <canvas id="telemetryChart" width="543" height="180"></canvas>
-      </div>
-    </div>
 
-    <div class="terminal-box">
-      <div class="terminal-head">
-        <span class="mono"><b>TELEMETRY REFLEX FEED</b> (Zero-LLM)</span>
-        <button class="btn sm" id="clearLogsBtn">Clear</button>
-      </div>
-      <div class="terminal-logs" id="terminalLogs" role="log" aria-live="polite"><div class="log-line"><span class="ts">09:33:23.698</span><span class="tag tag-state">SYSTEM</span><span>FlowMind Zero-LLM Coach reflex runtime online.</span></div><div class="log-line"><span class="ts">09:33:23.708</span><span class="tag tag-coach">STATE_BUS</span><span>RFC 6902 state bus connected: NATS KV bucket 'flowmind-state'.</span></div><div class="log-line"><span class="ts">09:33:23.708</span><span class="tag tag-ok">ROSTER</span><span>Active stint #1: Coder-Alpha with 1-hour KV-cache breakpoint.</span></div><div class="log-line"><span class="ts">09:33:25.499</span><span class="tag tag-ok">REFLEX</span><span>Step 25: Shealth=0.971 (S_rep=1.00, S_stag=0.92) in 14.8 μs -&gt; NOMINAL</span></div><div class="log-line"><span class="ts">09:33:27.298</span><span class="tag tag-ok">REFLEX</span><span>Step 26: Shealth=0.975 (S_rep=1.00, S_stag=0.93) in 14.8 μs -&gt; NOMINAL</span></div><div class="log-line"><span class="ts">09:33:29.098</span><span class="tag tag-ok">REFLEX</span><span>Step 27: Shealth=0.982 (S_rep=1.00, S_stag=0.95) in 14.8 μs -&gt; NOMINAL</span></div><div class="log-line"><span class="ts">09:33:30.898</span><span class="tag tag-ok">REFLEX</span><span>Step 28: Shealth=0.992 (S_rep=1.00, S_stag=0.98) in 14.8 μs -&gt; NOMINAL</span></div><div class="log-line"><span class="ts">09:33:32.699</span><span class="tag tag-ok">REFLEX</span><span>Step 29: Shealth=0.971 (S_rep=1.00, S_stag=0.92) in 14.8 μs -&gt; NOMINAL</span></div><div class="log-line"><span class="ts">09:33:34.499</span><span class="tag tag-ok">REFLEX</span><span>Step 30: Shealth=0.965 (S_rep=1.00, S_stag=0.90) in 14.8 μs -&gt; NOMINAL</span></div><div class="log-line"><span class="ts">09:33:36.299</span><span class="tag tag-ok">REFLEX</span><span>Step 31: Shealth=0.983 (S_rep=1.00, S_stag=0.95) in 14.8 μs -&gt; NOMINAL</span></div><div class="log-line"><span class="ts">09:33:38.098</span><span class="tag tag-ok">REFLEX</span><span>Step 32: Shealth=0.979 (S_rep=1.00, S_stag=0.94) in 14.8 μs -&gt; NOMINAL</span></div><div class="log-line"><span class="ts">09:33:39.899</span><span class="tag tag-swap">SWAP</span><span>CRITICAL: Shealth=0.977 &lt; 0.50 (or steps=15). Triggering bench substitution.</span></div><div class="log-line"><span class="ts">09:33:39.899</span><span class="tag tag-coach">FENCE</span><span>Monotonic CAS Fencing: #4902 -&gt; #4903 (Split-brain prevented)</span></div><div class="log-line"><span class="ts">09:33:39.899</span><span class="tag tag-state">COW</span><span>Firecracker CoW snapshot rollback completed in ~27.4 ms over vsock.</span></div><div class="log-line"><span class="ts">09:33:39.900</span><span class="tag tag-state">PATCH</span><span>State Coach emitted RFC 6902 Patch: [add /verified_milestones/-, add /dead_ends_log/-]</span></div><div class="log-line"><span class="ts">09:33:39.900</span><span class="tag tag-ok">ROSTER</span><span>Substituted: Coder-Alpha -&gt; Coder-Beta (Warm bench with 1-hr KV cache handoff)</span></div><div class="log-line"><span class="ts">09:33:41.699</span><span class="tag tag-ok">REFLEX</span><span>Step 34: Shealth=0.975 (S_rep=1.00, S_stag=0.93) in 14.8 μs -&gt; NOMINAL</span></div><div class="log-line"><span class="ts">09:33:43.498</span><span class="tag tag-ok">REFLEX</span><span>Step 35: Shealth=0.967 (S_rep=1.00, S_stag=0.91) in 14.8 μs -&gt; NOMINAL</span></div><div class="log-line"><span class="ts">09:33:45.299</span><span class="tag tag-ok">REFLEX</span><span>Step 36: Shealth=0.983 (S_rep=1.00, S_stag=0.95) in 14.8 μs -&gt; NOMINAL</span></div><div class="log-line"><span class="ts">09:33:47.098</span><span class="tag tag-ok">REFLEX</span><span>Step 37: Shealth=0.974 (S_rep=1.00, S_stag=0.92) in 14.8 μs -&gt; NOMINAL</span></div><div class="log-line"><span class="ts">09:33:48.898</span><span class="tag tag-ok">REFLEX</span><span>Step 38: Shealth=0.975 (S_rep=1.00, S_stag=0.93) in 14.8 μs -&gt; NOMINAL</span></div><div class="log-line"><span class="ts">09:33:50.698</span><span class="tag tag-ok">REFLEX</span><span>Step 39: Shealth=0.975 (S_rep=1.00, S_stag=0.93) in 14.8 μs -&gt; NOMINAL</span></div><div class="log-line"><span class="ts">09:33:52.499</span><span class="tag tag-ok">REFLEX</span><span>Step 40: Shealth=0.965 (S_rep=1.00, S_stag=0.90) in 14.8 μs -&gt; NOMINAL</span></div><div class="log-line"><span class="ts">09:33:54.298</span><span class="tag tag-ok">REFLEX</span><span>Step 41: Shealth=0.990 (S_rep=1.00, S_stag=0.97) in 14.8 μs -&gt; NOMINAL</span></div><div class="log-line"><span class="ts">09:33:56.098</span><span class="tag tag-ok">REFLEX</span><span>Step 42: Shealth=0.968 (S_rep=1.00, S_stag=0.91) in 14.8 μs -&gt; NOMINAL</span></div></div>
-    </div>
-  </div>
+      <div class="telemetry-viz">
+        <div class="chart-box">
+          <div class="chart-head">
+            <b>S_health Trajectory (Last 30 Turns)</b>
+            <span class="mono" style="color:var(--muted)">Swap cutoff: 0.50</span>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="telemetryChart" aria-label="S_health trajectory chart"></canvas>
+          </div>
+        </div>
 
-  <!-- CHAOS & FAULT INJECTION DECK -->
-  <div class="chaos-deck">
-    <div>
-      <b style="font-size:.9rem;display:block">Fault Injection &amp; Reflex Testing</b>
-      <span style="font-size:.8rem;color:var(--muted)">Inject real-world failure modes to trigger the Zero-LLM Coach reflex loop and bench substitution</span>
-    </div>
-    <div class="chaos-actions">
-      <button class="btn sm danger" id="injectLoopBtn">⚡ Tool Loop (S_rep=0.0)</button>
-      <button class="btn sm danger" id="injectStagBtn">🧠 Stagnation (S_stag=0.0)</button>
-      <button class="btn sm danger" id="forceStintBtn">🔄 Stint Cap (15 Steps)</button>
-      <button class="btn sm primary" id="restoreNominalBtn">🛡️ Nominal Flow</button>
-      <button class="btn sm" id="pauseStreamBtn">⏸️ Pause</button>
-    </div>
-  </div>
-</div></section>
+        <div class="terminal-box">
+          <div class="terminal-head">
+            <span class="mono"><b>REFLEX TELEMETRY FEED</b></span>
+            <button class="btn sm" id="clearLogsBtn" type="button">Clear</button>
+          </div>
+          <div class="terminal-logs" id="terminalLogs" role="log" aria-live="polite"></div>
+        </div>
+      </div>
 
-<section id="lineage"><div class="wrap">
-  <h2>From call graphs to a brain that credits its sources</h2>
-  <p class="intro">Each generation added a capability. Under each one, the people whose work it stands on.</p>
-  <div id="gens"><article class="gen"><div class="n">Gen 0</div><div><h3>Repository archaeology</h3><p>Mines Git history, intent tags (HACK, WORKAROUND, BUG_FIX) and churn hotspots, then compiles ASTs into call and dependency graphs with fan-in and fan-out analysis.</p><div class="built"><b>Built on</b> NetworkX authors (Aric Hagberg et al.), GitPython team</div></div></article><article class="gen"><div class="n">Gen 1</div><div><h3>Deliberation council</h3><p>Four investigative personas debate in three rounds: divergent theses, cross-critique, then quantitative trade-off matrices.</p><div class="built"><b>Built on</b> Pydantic (Samuel Colvin), Rich (Will McGugan)</div></div></article><article class="gen"><div class="n">Gen 2</div><div><h3>Machine-readable directives</h3><p>Verdicts compile into JSON task specs with ordered steps and invariant gates. The coding agent works in four phases: pre-flight invariant audit, AST context planning, code synthesis, post-mutation self-audit.</p><div class="built"><b>Built on</b> Pytest ecosystem, JSON Schema and RFC authors</div></div></article><article class="gen"><div class="n">Gen 3</div><div><h3>A2A bench rotation</h3><p>Three execution tiers with mid-game promotion. A state bus on NATS KV and Redis uses monotonic fencing tokens and RFC 6902 patches, and Firecracker snapshots roll back failed stints in about 28 ms.</p><div class="built"><b>Built on</b> Martin Kleppmann, Salvatore Sanfilippo, Derek Collison</div></div></article><article class="gen"><div class="n">Gen 4+</div><div><h3>Cognitive brain</h3><p>Tracks model evolution per generation and credits every learned invariant, heuristic and pattern to its source author, then injects that lineage into reasoning prompts. Runs on Gemma 3B, Claude 3.5, GPT-4o and Gemini 1.5.</p><div class="built"><b>Built on</b> Cosmic Souls Of Sovereignty Inc., Google Gemma team, Anthropic, OpenAI, open-source contributors</div></div></article></div>
-</div></section>
+      <div class="chaos-deck">
+        <div>
+          <b style="font-size:.9rem;display:block">Fault Injection &amp; Single-Axis Guardrail Testing</b>
+          <span style="font-size:.8rem;color:var(--muted)">Inject retry storms, thought stagnation, or stint boundaries to trigger atomic bench substitution</span>
+        </div>
+        <div class="chaos-actions">
+          <button class="btn sm danger" id="injectLoopBtn" type="button">Tool Loop (S_rep=0.0)</button>
+          <button class="btn sm danger" id="injectStagBtn" type="button">Stagnation (S_stag=0.0)</button>
+          <button class="btn sm danger" id="forceStintBtn" type="button">Stint Cap (15 Steps)</button>
+          <button class="btn sm primary" id="restoreNominalBtn" type="button">Nominal Flow</button>
+          <button class="btn sm" id="pauseStreamBtn" type="button">Pause</button>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section id="credits"><div class="wrap">
-  <h2>The people and projects behind each capability</h2>
-  <p class="intro">Every capability in the engine credits the developers and repositories below.</p>
-  <input class="search" id="q" type="search" placeholder="Search authors, projects or capabilities" aria-label="Search credits">
-  <ul class="ledger" id="ledger"><li data-s="cosmic souls of sovereignty inc. @new-world-arkitech genesis invariant reasoning engine, multi-agent dialectic consensus &amp; github actions runner. flowmind . --repo-owner 'cosmic souls' sovereignty cognitive brain invariant"><div><h3>Cosmic Souls Of Sovereignty Inc.</h3><div class="who">@new-world-arkitech</div></div><p style="margin:0">Genesis invariant reasoning engine, multi-agent dialectic consensus &amp; GitHub Actions runner.</p><div><code>flowmind . --repo-owner 'Cosmic Souls'</code></div></li><li data-s="martin kleppmann author, designing data-intensive applications monotonic fencing tokens that stop zombie agents from making split-brain changes. fencing_token &gt;= max_accepted_token distributed consistency state bus"><div><h3>Martin Kleppmann</h3><div class="who">Author, Designing Data-Intensive Applications</div></div><p style="margin:0">Monotonic fencing tokens that stop zombie agents from making split-brain changes.</p><div><code>fencing_token &gt;= max_accepted_token</code></div></li><li data-s="networkx project aric hagberg, dan schult, pieter swart directed ast call and dependency graphs, cycle detection, fan-in and fan-out metrics. nx.digraph() graph dag topology python"><div><h3>NetworkX project</h3><div class="who">Aric Hagberg, Dan Schult, Pieter Swart</div></div><p style="margin:0">Directed AST call and dependency graphs, cycle detection, fan-in and fan-out metrics.</p><div><code>nx.DiGraph()</code></div></li><li data-s="nats.io and derek collison synadia and cncf jetstream key-value buckets for asynchronous agent coordination. nats jetstream kv + revision cas synadia event broker"><div><h3>NATS.io and Derek Collison</h3><div class="who">Synadia and CNCF</div></div><p style="margin:0">JetStream key-value buckets for asynchronous agent coordination.</p><div><code>NATS JetStream KV + revision CAS</code></div></li><li data-s="salvatore sanfilippo (antirez) creator of redis sub-millisecond atomic compare-and-swap for bench swaps and shared ledgers. flowmind_state_bus_backend=redis redis memory cas"><div><h3>Salvatore Sanfilippo (antirez)</h3><div class="who">Creator of Redis</div></div><p style="margin:0">Sub-millisecond atomic compare-and-swap for bench swaps and shared ledgers.</p><div><code>FLOWMIND_STATE_BUS_BACKEND=redis</code></div></li><li data-s="firecracker team amazon web services open source copy-on-write snapshots and roughly 28 ms rollback of failed stints over vsock. sandbox_provider = firecracker_vsock microvm aws sandbox isolation"><div><h3>Firecracker team</h3><div class="who">Amazon Web Services open source</div></div><p style="margin:0">Copy-on-write snapshots and roughly 28 ms rollback of failed stints over vsock.</p><div><code>sandbox_provider = firecracker_vsock</code></div></li><li data-s="samuel colvin and pydantic pydantic and fastapi ecosystem strictly typed schemas for archaeology, verdicts and rfc 6902 directives. basemodel + strict gates validation types schema"><div><h3>Samuel Colvin and Pydantic</h3><div class="who">Pydantic and FastAPI ecosystem</div></div><p style="margin:0">Strictly typed schemas for archaeology, verdicts and RFC 6902 directives.</p><div><code>BaseModel + strict gates</code></div></li><li data-s="google gemma team google deepmind compact 3b open weights that run locally through ollama, vllm or sglang. flowmind --model-provider gemma open model carrier local"><div><h3>Google Gemma team</h3><div class="who">Google DeepMind</div></div><p style="margin:0">Compact 3B open weights that run locally through Ollama, vLLM or SGLang.</p><div><code>flowmind --model-provider gemma</code></div></li><li data-s="mermaid.js team knut sveidqvist and community interactive architecture diagrams inside html audit reports. flowmind --report-html audit.html diagrams visual dag"><div><h3>Mermaid.js team</h3><div class="who">Knut Sveidqvist and community</div></div><p style="margin:0">Interactive architecture diagrams inside HTML audit reports.</p><div><code>flowmind --report-html audit.html</code></div></li><li data-s="rfc 6902 authors paul bryan and mark nottingham (ietf) deterministic json patch for atomic handoffs and timeout sync. {&quot;op&quot;:&quot;replace&quot;,&quot;path&quot;:&quot;/ast/state&quot;} json patch ietf standard"><div><h3>RFC 6902 authors</h3><div class="who">Paul Bryan and Mark Nottingham (IETF)</div></div><p style="margin:0">Deterministic JSON Patch for atomic handoffs and timeout sync.</p><div><code>{"op":"replace","path":"/ast/state"}</code></div></li></ul>
-  <p class="empty" id="none" hidden="">No credits match that search. Try a project name or an author.</p>
-</div></section>
+  <section id="prr">
+    <div class="wrap">
+      <h2>9-Layer Production Readiness Review (PRR)</h2>
+      <p class="intro">Built from normative 2025–2026 standards: OWASP ASVS 5.0.0, OWASP Top 10:2025, RFC 9457, W3C Trace Context, CycloneDX 1.6 SBOM, Five DORA Metrics, and Google SRE multi-window SLO burn-rate alerting.</p>
+      <div class="grid-cards" id="prrGrid"></div>
+    </div>
+  </section>
 
-<section id="council"><div class="wrap">
-  <h2>Four personas argue every change</h2>
-  <p class="intro">Each takes a fixed position in round one, cross-examines the others, then scores the trade-offs.</p>
-  <div class="tabs" role="tablist" id="tabs"><button role="tab" aria-selected="true">Dr. Aris Vance</button><button role="tab" aria-selected="false">Elena Rostova</button><button role="tab" aria-selected="false">Kaelen Cross</button><button role="tab" aria-selected="false">Seraphina Locke</button></div>
-  <div class="persona" id="persona" role="tabpanel"><div><h3>Dr. Aris Vance</h3><div class="role">Component topology and bottlenecks</div><p style="margin:0">Analyzes fan-in and fan-out density, pipeline bottlenecks and cyclic package dependencies on NetworkX AST graphs.</p><blockquote>A single tight coupling in your core domain multiplies your blast radius. Decouple early, or suffer distributed state collapse.</blockquote></div><div><div class="trait"><div><span>Blast radius vigilance</span><b>98%</b></div><div class="bar"><i style="width:98%"></i></div></div><div class="trait"><div><span>Fan-in / fan-out scrutiny</span><b>95%</b></div><div class="bar"><i style="width:95%"></i></div></div><div class="trait"><div><span>Pragmatism and speed</span><b>45%</b></div><div class="bar"><i style="width:45%"></i></div></div><div class="trait"><div><span>Dependency decoupling</span><b>92%</b></div><div class="bar"><i style="width:92%"></i></div></div></div></div>
-</div></section>
+  <section id="lineage">
+    <div class="wrap">
+      <h2>From call graphs to an accredited cognitive brain</h2>
+      <p class="intro">Five architectural generations combining deterministic graph theory, multi-agent deliberation, production static gates, and Cloudflare Workers edge execution.</p>
+      <div id="gens"></div>
+    </div>
+  </section>
 
-<section id="simulator"><div class="wrap">
-  <h2>Manual Formula Sandbox</h2>
-  <p class="intro">Drag the manual sliders to explore the exact weights and math governing the Zero-LLM coach reflex loop.</p>
-  <div class="sim" id="sim">
-    <div>
-      <div class="ctl"><label for="rep">Repetition score <span id="v-rep">0.85</span></label><input type="range" id="rep" min="0" max="1" step=".05" value=".85"><small>How varied the agent’s AST actions are. 1.0 means no looping.</small></div>
-      <div class="ctl"><label for="stag">Stagnation score <span id="v-stag">0.90</span></label><input type="range" id="stag" min="0" max="1" step=".05" value=".9"><small>Progress through the directive’s step milestones.</small></div>
-      <div class="ctl"><label for="cyc">Cycle freedom <span id="v-cyc">0.80</span></label><input type="range" id="cyc" min="0" max="1" step=".05" value=".8"><small>Detects circular edits to the same AST subtree.</small></div>
-      <div class="ctl"><label for="stp">Steps in this stint <span id="v-stp">7 / 15</span></label><input type="range" id="stp" min="1" max="20" step="1" value="7"><small>A swap is forced at 15 steps or 12k tokens of output.</small></div>
+  <section id="credits">
+    <div class="wrap">
+      <h2>Accredited Maintainers &amp; Foundational Projects</h2>
+      <p class="intro">FlowMind persists repository owner attribution inside <code>.flowmind/brain.json</code> and injects lineage context into reasoning prompts.</p>
+      <label for="q" class="skip-link">Search credits</label>
+      <input class="search" id="q" type="search" placeholder="Search authors, projects, or capabilities" aria-label="Search credits">
+      <ul class="ledger" id="ledger"></ul>
+      <p id="none" hidden style="color:var(--muted)">No credits match that search.</p>
     </div>
-    <div>
-      <div class="mono" style="font-size:.8rem;color:var(--muted)">Agent health</div>
-      <div class="score" id="score">0.855</div>
-      <div class="gauge" aria-hidden="true"><i id="fill" style="width: 85.5%;"></i><b></b></div>
-      <div style="font-size:.82rem;color:var(--muted)">Swap threshold: below 0.50</div>
-      <p class="status" id="status" role="status">Healthy. The agent stays in Tier 2 and no swap is needed.</p>
-      <ol class="steps">
-        <li>Increment the monotonic fencing token (CAS)</li>
-        <li>Roll back the dirty stint with a Firecracker snapshot (~28 ms)</li>
-        <li>Distill the private scratchpad into an RFC 6902 JSON patch</li>
-        <li>Dispatch a warm bench player with a 1-hour KV cache</li>
-      </ol>
-    </div>
-  </div>
-</div></section>
+  </section>
 
-<section id="spec"><div class="wrap">
-  <div class="head">
-    <div><h2>What a directive looks like</h2><p class="intro" style="margin-bottom:0">Deliberation compiles into a schema-checked spec the coding agent must satisfy before a gate opens.</p></div>
-    <button class="btn" id="specBtn">Copy spec</button>
-  </div>
-  <p class="mono" style="font-size:.8rem;color:var(--ok);margin:1.5rem 0 .6rem">TASK-VERDICT-SAMPLE_REPO-001.json · schema valid</p>
-  <pre><code id="json">{
-  "task_id": "TASK-VERDICT-SAMPLE_REPO-001",
-  "title": "Architectural Refactoring Spec: Targeted Invariant-Guarded Decoupling Strategy",
-  "architectural_invariants": [
-    {
-      "id": "INV-001",
-      "rule": "Domain entities must not directly import or invoke database / storage adapters.",
-      "invariant_type": "IMPORT_RESTRICTION",
-      "enforcement_scope": "core.*",
-      "verification_heuristic": "Check AST imports of core modules for storage/db dependencies.",
-      "accredited_lineage": "Martin Kleppmann (Bounded Domain Adapters)"
-    }
-  ],
-  "execution_directives": [
-    {
-      "step_number": 1,
-      "action_type": "CREATE_FILE",
-      "target_file": "core/interfaces.py",
-      "target_symbol": "ExecutionProtocol",
-      "instruction": "Define a clean abstraction protocol 'ExecutionProtocol' with standard execute() method.",
-      "preconditions": [
-        "Repository path exists"
-      ],
-      "postconditions": [
-        "File 'core/interfaces.py' exists and exports ExecutionProtocol"
-      ],
-      "diff_strategy": "NEW_MODULE"
-    }
-  ],
-  "verification_gates": [
-    {
-      "gate_id": "GATE-01",
-      "gate_name": "AST Syntax &amp; Symbol Audit",
-      "gate_type": "AST_SYNTAX_CHECK",
-      "target": "all_mutated_files",
-      "criteria": "All modified and newly created files must compile to valid Python AST without syntax errors.",
-      "status": "PASSED"
-    }
-  ]
-}</code></pre>
-</div></section>
+  <section id="council">
+    <div class="wrap">
+      <h2>4-Persona Deliberation Council</h2>
+      <p class="intro">Four specialized personas debate across three rounds: divergent theses, cross-critique ruling out dead ends, and a data-driven trade-off matrix.</p>
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div class="persona" id="persona" role="tabpanel"></div>
+    </div>
+  </section>
 
-<section><div class="wrap">
-  <h2>Help for developers new to a codebase</h2>
-  <p class="intro">FlowMind also explains code, diagnoses errors and writes up what a session taught.</p>
-  <div class="tools">
-    <div><h3>Code explainer</h3><p>Turns a convoluted module into mental models, responsibilities and usage recipes.</p><code>flowmind --explain sample_repo/rewards.py</code></div>
-    <div><h3>Error diagnostician</h3><p>Reads stack traces, flags anti-patterns such as mutable defaults, and drafts the fix.</p><code>flowmind --debug "AttributeError: ..."</code></div>
-    <div><h3>Architectural guide</h3><p>Maps a change against your domain layer boundaries before you write any code.</p><code>flowmind --guide "Add Redis cache"</code></div>
-    <div><h3>Retrospectives</h3><p>Writes a “what we learned” brief with ruled-out dead ends and trade-offs.</p><code>flowmind --retro session_004</code></div>
-  </div>
-</div></section>
+  <section id="simulator">
+    <div class="wrap">
+      <h2>Mathematical Formula Sandbox</h2>
+      <p class="intro">Explore the exact weights, continuous stagnation curve, and single-axis guardrails governing bench rotation.</p>
+      <div class="sim" id="sim">
+        <div>
+          <div class="ctl"><label for="rep">Repetition score (S_rep) <span id="v-rep">0.85</span></label><input type="range" id="rep" min="0" max="1" step="0.05" value="0.85"><small>1.0 means full action diversity; 0.0 triggers RETRY_STORM.</small></div>
+          <div class="ctl"><label for="stag">Stagnation score (S_stag) <span id="v-stag">0.90</span></label><input type="range" id="stag" min="0" max="1" step="0.05" value="0.90"><small>Continuous curve 1 - (sim / 0.85)^2; 0.0 at Jaccard &gt;= 0.85.</small></div>
+          <div class="ctl"><label for="cyc">Cycle freedom (S_cycle) <span id="v-cyc">0.80</span></label><input type="range" id="cyc" min="0" max="1" step="0.05" value="0.80"><small>Detects period-2/3/4 target oscillation loops.</small></div>
+          <div class="ctl"><label for="stp">Steps in this stint <span id="v-stp">7 / 15</span></label><input type="range" id="stp" min="1" max="20" step="1" value="7"><small>Forced bench rotation at 15 steps or 12,000 tokens.</small></div>
+        </div>
+        <div>
+          <div class="mono" style="font-size:.8rem;color:var(--muted)">Agent health</div>
+          <div class="score" id="score">0.855</div>
+          <div class="gauge" aria-hidden="true"><i id="fill" style="width:85.5%"></i><b></b></div>
+          <div style="font-size:.82rem;color:var(--muted)">Swap cutoff: S_health &lt; 0.50 or single-axis fault</div>
+          <p class="status" id="status" role="status"></p>
+          <ol class="steps">
+            <li>Increment monotonic CAS fencing token</li>
+            <li>Roll back dirty workspace via CoW snapshot</li>
+            <li>Commit RFC 6902 JSON Patch to state bus</li>
+            <li>Dispatch next warm roster player &amp; promote tier</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section id="audits"><div class="wrap">
-  <h2>Live Repository Case Studies &amp; Interactive HTML Audits</h2>
-  <p class="intro">Explore actual executive architectural audit reports synthesized live by FlowMind across benchmark repositories, complete with interactive Mermaid component flow DAGs, quantitative trade-off matrices, and Shannon author entropy diagnostics.</p>
-  <div class="tools" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
-    <div style="background:var(--card);padding:1.4rem;border-radius:var(--radius);border:1px solid var(--border)">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
-        <h3 style="margin:0">Self</h3>
-        <span class="mono" style="font-size:.7rem;padding:.2rem .4rem;border-radius:4px;background:rgba(39,68,232,.1);color:var(--accent)">Stage 150</span>
+  <section id="spec">
+    <div class="wrap">
+      <div class="telemetry-header">
+        <div>
+          <h2>Machine-Readable Directive &amp; Gate Spec</h2>
+          <p class="intro" style="margin-bottom:0">Every council verdict compiles into a strict Pydantic v2 spec checked against all 7 verification gates.</p>
+        </div>
+        <button class="btn" id="specBtn" type="button">Copy spec</button>
       </div>
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem">new-world-arkitech/Self: Component flow, decoupled boundaries, and foundational clean architecture.</p>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/self_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Audit Report</a>
+      <pre><code id="json"></code></pre>
     </div>
-    <div style="background:var(--card);padding:1.4rem;border-radius:var(--radius);border:1px solid var(--border)">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
-        <h3 style="margin:0">nanoGPT</h3>
-        <span class="mono" style="font-size:.7rem;padding:.2rem .4rem;border-radius:4px;background:rgba(23,121,94,.1);color:var(--ok)">Stage 151</span>
-      </div>
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem">karpathy/nanoGPT: Minimal PyTorch transformer, acyclic training pipelines, and zero cyclic imports.</p>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/nanogpt_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Audit Report</a>
-    </div>
-    <div style="background:var(--card);padding:1.4rem;border-radius:var(--radius);border:1px solid var(--border)">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
-        <h3 style="margin:0">requests</h3>
-        <span class="mono" style="font-size:.7rem;padding:.2rem .4rem;border-radius:4px;background:rgba(184,50,42,.1);color:var(--bad)">Stage 152</span>
-      </div>
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem">psf/requests: High author entropy (H=2.25), socket transport adapters, and historical firefighting spirals.</p>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/requests_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Audit Report</a>
-    </div>
-    <div style="background:var(--card);padding:1.4rem;border-radius:var(--radius);border:1px solid var(--border)">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
-        <h3 style="margin:0">flask</h3>
-        <span class="mono" style="font-size:.7rem;padding:.2rem .4rem;border-radius:4px;background:rgba(39,68,232,.1);color:var(--accent)">Stage 153</span>
-      </div>
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem">pallets/flask: WSGI request context stacks, dynamic routing dispatch, and Blueprint modularization.</p>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/flask_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Audit Report</a>
-    </div>
-    <div style="background:var(--card);padding:1.4rem;border-radius:var(--radius);border:1px solid var(--border)">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
-        <h3 style="margin:0">OMNI-3</h3>
-        <span class="mono" style="font-size:.7rem;padding:.2rem .4rem;border-radius:4px;background:rgba(23,121,94,.1);color:var(--ok)">Stage 157</span>
-      </div>
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem">The-Arkitech/OMNI-3: Protect, Preserve, Prosper. Encapsulated cryptographic state, signature verification, and zero-mock execution invariants.</p>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/the_arkitech_omni3_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Audit Report</a>
-    </div>
-    <div style="background:var(--card);padding:1.4rem;border-radius:var(--radius);border:1px solid var(--border)">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
-        <h3 style="margin:0">_beautifulOS</h3>
-        <span class="mono" style="font-size:.7rem;padding:.2rem .4rem;border-radius:4px;background:rgba(39,68,232,.1);color:var(--accent)">Stage 158</span>
-      </div>
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem">The-Arkitech/_beautifulOS: Bare Metal Zero Knowledge Agentic OS in Rust, agentic dispatch kernel, and decoupled call boundaries.</p>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/the_arkitech_beautifulos_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Audit Report</a>
-    </div>
-    <div style="background:var(--card);padding:1.4rem;border-radius:var(--radius);border:1px solid var(--border)">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
-        <h3 style="margin:0">firebase-tools</h3>
-        <span class="mono" style="font-size:.7rem;padding:.2rem .4rem;border-radius:4px;background:rgba(184,50,42,.1);color:var(--bad)">Stage 159</span>
-      </div>
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem">firebase/firebase-tools: Official CLI &amp; emulator suites. Conway author entropy (H=2.32), and emulator firefighting spirals.</p>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/firebase_tools_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Audit Report</a>
-    </div>
-    <div style="background:var(--card);padding:1.4rem;border-radius:var(--radius);border:1px solid var(--border)">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
-        <h3 style="margin:0">pocketbase</h3>
-        <span class="mono" style="font-size:.7rem;padding:.2rem .4rem;border-radius:4px;background:rgba(23,121,94,.1);color:var(--ok)">Stage 160</span>
-      </div>
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem">pocketbase/pocketbase: Embedded SQLite &amp; Go backend. High single-maintainer discipline (H=0.00) and zero cyclic dependencies.</p>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/pocketbase_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Audit Report</a>
-    </div>
-    <div style="background:var(--card);padding:1.4rem;border-radius:var(--radius);border:1px solid var(--border)">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
-        <h3 style="margin:0">appwrite</h3>
-        <span class="mono" style="font-size:.7rem;padding:.2rem .4rem;border-radius:4px;background:rgba(184,50,42,.1);color:var(--bad)">Stage 161</span>
-      </div>
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem">appwrite/appwrite: Open-source backend platform. 18 call graph boundaries, HTTP adapter churn, and rapid-release spirals.</p>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/appwrite_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Audit Report</a>
-    </div>
-    <div style="background:var(--card);padding:1.4rem;border-radius:var(--radius);border:1px solid var(--border)">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
-        <h3 style="margin:0">supabase</h3>
-        <span class="mono" style="font-size:.7rem;padding:.2rem .4rem;border-radius:4px;background:rgba(39,68,232,.1);color:var(--accent)">Stage 162</span>
-      </div>
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem">supabase/supabase: The open-source Firebase alternative. 60 call graph boundaries, Studio UI dataflow, and multi-author entropy (H=1.58).</p>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/supabase_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Audit Report</a>
-    </div>
-    <div style="background:var(--card);padding:1.4rem;border-radius:var(--radius);border:1px solid var(--border)">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
-        <h3 style="margin:0">adk-recipes</h3>
-        <span class="mono" style="font-size:.7rem;padding:.2rem .4rem;border-radius:4px;background:rgba(23,121,94,.1);color:var(--ok)">Stage 164</span>
-      </div>
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem">google/adk-recipes: Google Agent Development Kit patterns. 1,753 modules, 94,766 call boundaries, and 0 cyclic dependencies.</p>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/adk_recipes_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Audit Report</a>
-    </div>
-    <div style="background:var(--card);padding:1.4rem;border-radius:var(--radius);border:1px solid var(--border)">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
-        <h3 style="margin:0">TheAlgorithms/Python</h3>
-        <span class="mono" style="font-size:.7rem;padding:.2rem .4rem;border-radius:4px;background:rgba(23,121,94,.1);color:var(--ok)">Stage 165</span>
-      </div>
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem">TheAlgorithms/Python: 225k+ stars. 1,602 scanned modules, 20,264 call graph boundaries, and 0 dependency cycles.</p>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/thealgorithms_python_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Audit Report</a>
-    </div>
-    <div style="background:var(--card);padding:1.4rem;border-radius:var(--radius);border:1px solid var(--border)">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
-        <h3 style="margin:0">fastai</h3>
-        <span class="mono" style="font-size:.7rem;padding:.2rem .4rem;border-radius:4px;background:rgba(39,68,232,.1);color:var(--accent)">Stage 170</span>
-      </div>
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem">fastai/fastai: Deep learning library. 94 modules, 6,836 call boundaries, vision/tabular pipelines, and 0 cyclic loops.</p>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/fastai_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Audit Report</a>
-    </div>
-    <div style="background:var(--card);padding:1.4rem;border-radius:var(--radius);border:1px solid var(--border)">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
-        <h3 style="margin:0">it-tools</h3>
-        <span class="mono" style="font-size:.7rem;padding:.2rem .4rem;border-radius:4px;background:rgba(23,121,94,.1);color:var(--ok)">Stage 172</span>
-      </div>
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem">CorentinTh/it-tools: 41k+ stars. 100+ developer utilities in Vue &amp; TypeScript with clean decoupled state pipelines.</p>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/it_tools_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Audit Report</a>
-    </div>
-    <div style="background:var(--card);padding:1.4rem;border-radius:var(--radius);border:1px solid var(--border)">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
-        <h3 style="margin:0">tailwindcss</h3>
-        <span class="mono" style="font-size:.7rem;padding:.2rem .4rem;border-radius:4px;background:rgba(39,68,232,.1);color:var(--accent)">Stage 175</span>
-      </div>
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem">tailwindlabs/tailwindcss: 98k+ stars. Utility-first CSS engine, monorepo compiler pipeline, and zero cyclic imports.</p>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/tailwindcss_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Audit Report</a>
-    </div>
-    <div style="background:var(--card);padding:1.4rem;border-radius:var(--radius);border:1px solid var(--border)">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
-        <h3 style="margin:0">simplex-chat</h3>
-        <span class="mono" style="font-size:.7rem;padding:.2rem .4rem;border-radius:4px;background:rgba(23,121,94,.1);color:var(--ok)">Stage 177</span>
-      </div>
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem">simplex-chat/simplex-chat: 100% private decentralized messaging in Haskell. 25 modules, 1,668 call boundaries, 0 cycles.</p>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/simplex_chat_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Audit Report</a>
-    </div>
-    <div style="background:var(--card);padding:1.4rem;border-radius:var(--radius);border:1px solid var(--border)">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
-        <h3 style="margin:0">rust-lang/rust</h3>
-        <span class="mono" style="font-size:.7rem;padding:.2rem .4rem;border-radius:4px;background:rgba(23,121,94,.1);color:var(--ok)">Stage 178</span>
-      </div>
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem">rust-lang/rust: 121k+ stars. Rust compiler, standard library, 44 core modules, 3,736 call boundaries, and 0 cyclic loops.</p>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/rust_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Audit Report</a>
-    </div>
-    <div style="background:var(--card);padding:1.4rem;border-radius:var(--radius);border:1px solid var(--border)">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
-        <h3 style="margin:0">kubernetes</h3>
-        <span class="mono" style="font-size:.7rem;padding:.2rem .4rem;border-radius:4px;background:rgba(39,68,232,.1);color:var(--accent)">Stage 179</span>
-      </div>
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem">kubernetes/kubernetes: 128k+ stars. Production-grade container scheduling engine, client-go packages, and decoupled controllers.</p>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/kubernetes_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Audit Report</a>
-    </div>
-    <div style="background:var(--card);padding:1.4rem;border-radius:var(--radius);border:1px solid var(--border)">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem">
-        <h3 style="margin:0">ludo-cli</h3>
-        <span class="mono" style="font-size:.7rem;padding:.2rem .4rem;border-radius:4px;background:rgba(23,121,94,.1);color:var(--ok)">Stage 180</span>
-      </div>
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem">Ludo-AI/ludo-cli: AI game asset &amp; sprite generator CLI with 32 offline tools for Godot, Unity, Phaser, and Claude/Cursor coding agents.</p>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/ludo_cli_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Audit Report</a>
-    </div>
-  </div>
-</div></section>
+  </section>
 
-<!-- WHAT WE LEARNED: RETROSPECTIVE SECTION -->
-<section id="retrospective"><div class="wrap">
-  <div class="telemetry-header">
-    <div>
-      <h2>🎓 What We Learned: Architectural Retrospectives</h2>
-      <p class="intro" style="margin-bottom:0">Whenever FlowMind investigates a codebase, the 4-perspective Deliberation Council synthesizes a deep engineering retrospective: uncovering the original developer mental model, establishing immutable invariants, ruling out dangerous dead ends, and codifying core lessons for the engineering team.</p>
-    </div>
-  </div>
-
-  <div class="tabs" id="retroTabs" style="margin-top:1.5rem;margin-bottom:1.5rem;display:flex;flex-wrap:wrap;gap:.4rem">
-    <button class="btn sm primary" onclick="selectRetro('adk-recipes', this)" aria-selected="true">google/adk-recipes</button>
-    <button class="btn sm" onclick="selectRetro('ludo-cli', this)" aria-selected="false">ludo-cli</button>
-    <button class="btn sm" onclick="selectRetro('thealgorithms', this)" aria-selected="false">TheAlgorithms/Python</button>
-    <button class="btn sm" onclick="selectRetro('kubernetes', this)" aria-selected="false">kubernetes</button>
-    <button class="btn sm" onclick="selectRetro('rust', this)" aria-selected="false">rust-lang</button>
-    <button class="btn sm" onclick="selectRetro('fastai', this)" aria-selected="false">fastai</button>
-    <button class="btn sm" onclick="selectRetro('simplex-chat', this)" aria-selected="false">simplex-chat</button>
-    <button class="btn sm" onclick="selectRetro('tailwindcss', this)" aria-selected="false">tailwindcss</button>
-    <button class="btn sm" onclick="selectRetro('omni3', this)" aria-selected="false">The-Arkitech/OMNI-3</button>
-    <button class="btn sm" onclick="selectRetro('beautifulos', this)" aria-selected="false">The-Arkitech/_beautifulOS</button>
-    <button class="btn sm" onclick="selectRetro('firebase', this)" aria-selected="false">firebase-tools</button>
-    <button class="btn sm" onclick="selectRetro('pocketbase', this)" aria-selected="false">pocketbase</button>
-    <button class="btn sm" onclick="selectRetro('supabase', this)" aria-selected="false">supabase</button>
-  </div>
-
-  <div id="retroContainer" style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:2rem">
-    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem;border-bottom:1px solid var(--line);padding-bottom:1rem">
+  <section>
+    <div class="wrap deploy">
       <div>
-        <h3 style="font-size:1.45rem;margin:0 0 .3rem 0">google/adk-recipes</h3>
-        <span class="mono" style="font-size:.78rem;color:var(--muted)">Stage 164 (FlowMind-v1.164.0-cognitive) • Author: <strong style="color:var(--ink)">google (Google ADK Team)</strong> (Apache-2.0)</span>
+        <h2>Run locally, in CI, or on Cloudflare Workers</h2>
+        <p class="intro" style="margin-bottom:0">Run audits via CLI, launch the hardened local cockpit at <code>127.0.0.1:8000/dashboard</code>, or deploy the edge gateway via <code>cf deploy</code>.</p>
       </div>
-      <a href="https://flowmind-webhook-gateway.evl-arkitech.workers.dev/audits/adk_recipes_audit.html" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Full Interactive Audit Report</a>
+      <pre><code># Run 7-gate self-audit + 9-layer PRR + CycloneDX 1.6 SBOM
+./flowmind-cli . --dry-run --fail-on-gates --prr --sbom bom.cdx.json
+
+# Start local cockpit (RFC 9457, W3C traceparent, nonce CSP)
+./flowmind-cli serve
+
+# Deploy Cloudflare Worker edge gateway
+cd worker &amp;&amp; cf deploy</code></pre>
     </div>
-
-    <!-- EXECUTIVE SUMMARY -->
-    <div style="background:var(--code);border-left:4px solid var(--accent);border-radius:0 6px 6px 0;padding:1.15rem;margin-bottom:1.25rem">
-      <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);font-weight:700;margin-bottom:.35rem">📌 Executive Retrospective Summary</div>
-      <div style="font-size:.95rem;line-height:1.6;color:var(--ink)">During this session on 'adk-recipes', FlowMind analyzed 1,753 modules, 94,766 call boundaries, and 0 circular loops. The Multi-Agent Council reached unanimous consensus on: 'Targeted Invariant-Guarded Decoupling Strategy'.</div>
-    </div>
-
-    <!-- DEVELOPER INTENT -->
-    <div style="background:var(--code);border-left:4px solid var(--ok);border-radius:0 6px 6px 0;padding:1.15rem;margin-bottom:1.75rem">
-      <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--ok);font-weight:700;margin-bottom:.35rem">🧠 Developer Mental Model &amp; Mindset Uncovered</div>
-      <div style="font-size:.95rem;line-height:1.6;color:var(--ink)">Engineered for enterprise modularity and pluggable vertical recipes. Developers prioritized strict component boundaries and clean single-responsibility packages, keeping the entire import graph acyclic despite massive scale.</div>
-    </div>
-
-    <!-- TWO-COLUMN GRID: INVARIANTS & LESSONS vs DEAD ENDS & MILESTONES -->
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;margin-bottom:1.5rem">
-      <div>
-        <h4 style="font-size:1.05rem;color:var(--ink);margin-bottom:.65rem;display:flex;align-items:center;gap:.4rem">🛡️ Non-Negotiable Invariants Established</h4>
-        <ul style="padding-left:1.25rem;margin:0 0 1.25rem 0;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.45rem">
-          <li style="color:var(--ink)"><code class="mono" style="font-size:.8rem;background:rgba(143,163,255,.1);color:var(--accent);padding:.15rem .35rem;border-radius:3px">[INV-001] Domain entities must not directly import or invoke database / storage adapters. (Scope: core.*)</code></li><li style="color:var(--ink)"><code class="mono" style="font-size:.8rem;background:rgba(143,163,255,.1);color:var(--accent);padding:.15rem .35rem;border-radius:3px">[INV-002] State transitions must remain atomic and preserve immutability or lock protection. (Scope: services.*)</code></li><li style="color:var(--ink)"><code class="mono" style="font-size:.8rem;background:rgba(143,163,255,.1);color:var(--accent);padding:.15rem .35rem;border-radius:3px">[INV-003] Public method signatures on caller interfaces must maintain backward compatibility. (Scope: api.*, services.*)</code></li>
-        </ul>
-
-        <h4 style="font-size:1.05rem;color:var(--ink);margin-bottom:.65rem;display:flex;align-items:center;gap:.4rem">💡 Top Engineering Lessons for the Team</h4>
-        <ol style="padding-left:1.25rem;margin:0;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.45rem">
-          <li style="color:var(--ink)"><span style="color:var(--ink)">Keep the component import graph acyclic—circular dependencies multiply bug surface areas exponentially.</span></li><li style="color:var(--ink)"><span style="color:var(--ink)">Decouple domain business logic from database, network, and storage dependencies.</span></li><li style="color:var(--ink)"><span style="color:var(--ink)">Always wrap shared hot-churn modules behind stable, backward-compatible protocols.</span></li><li style="color:var(--ink)"><span style="color:var(--ink)">Preserve verified invariants with automated regression gates before merging code.</span></li>
-        </ol>
-      </div>
-
-      <div>
-        <h4 style="font-size:1.05rem;color:var(--ink);margin-bottom:.65rem;display:flex;align-items:center;gap:.4rem">🚫 Approaches Ruled Out (Council Dead Ends)</h4>
-        <ul style="padding-left:1.25rem;margin:0 0 1.25rem 0;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.45rem">
-          <li style="color:var(--bad)">Monolithic modernizer rewrite: Rejected by Council due to massive blast radius across 1,753 dependent callers.</li><li style="color:var(--bad)">In-place mutable monkeypatching: Rejected as it accumulates cognitive debt and masks underlying service coupling.</li>
-        </ul>
-
-        <h4 style="font-size:1.05rem;color:var(--ink);margin-bottom:.65rem;display:flex;align-items:center;gap:.4rem">🎯 Verified Milestones Achieved</h4>
-        <ul style="padding-left:1.25rem;margin:0;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.45rem">
-          <li style="color:var(--ok)">Zero AST circular import loops verified across 94,766 call boundaries.</li><li style="color:var(--ok)">Decoupled ExecutionProtocol contract codified and accredited.</li><li style="color:var(--ok)">Automated invariant regression test suite validated in CI.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</div></section>
-
-<section><div class="wrap deploy">
-  <div>
-    <h2>Run it in production</h2>
-    <p class="intro" style="margin-bottom:0">The distributed stack uses a Redis CAS state bus, NATS JetStream, OpenTelemetry tracing through Jaeger, and local Firecracker sandboxes over vsock.</p>
-  </div>
-  <pre><code># Start the full stack
-$ docker compose up --build
-
-# Open the client cockpit
-$ flowmind serve
-http://localhost:8000/dashboard</code></pre>
-</div></section>
+  </section>
 </main>
 
-<footer><div class="wrap">
-  <div class="corporate-box">
-    <div>
-      <h4>Cosmic Souls Of Sovereignty Inc.</h4>
-      <p>
-        Lead Systems &amp; Cognitive Architecture by <a href="https://github.com/new-world-arkitech" target="_blank" rel="noopener">@new-world-arkitech</a>.<br>
-        Websites: <a href="https://cosmicsoul.org/" target="_blank" rel="noopener">cosmicsoul.org</a> · <a href="https://new-world-arkitech.dev/" target="_blank" rel="noopener">new-world-arkitech.dev</a><br>
-        Toll-Free: <a href="tel:+18333267642">833-3-Cosmic</a> (833-326-7642)
-      </p>
-    </div>
-    <div>
-      <h4>Legal &amp; Corporate Office</h4>
-      <p>
-        3723 Greenville Ave PMB 78450<br>
-        Dallas, TX 75206, United States<br>
-        Inquiries: <a href="mailto:legal@cosmicsoul.org">legal@cosmicsoul.org</a> · <a href="mailto:arkitech@new-world-arkitech.dev">arkitech@new-world-arkitech.dev</a>
-      </p>
-    </div>
+<footer>
+  <div class="wrap footer-row">
+    <span>FlowMind &middot; Maintained by <a href="https://github.com/noetic-build/flowmind" target="_blank" rel="noopener">noetic-build</a></span>
+    <span>Attribution Lineage &middot; OWASP ASVS L2 &middot; CycloneDX 1.6 &middot; <a href="https://github.com/noetic-build/flowmind/actions" target="_blank" rel="noopener">GitHub Actions CI</a></span>
   </div>
-
-  <div class="footer-row">
-    <span>Dedicated to the open-source creators behind autonomous software architecture.</span>
-    <span>Released under <a href="https://github.com/new-world-arkitech/RepoRewards/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a> · Attribution Lineage</span>
-  </div>
-</div></footer>
+</footer>
 
 <dialog id="brain" aria-labelledby="bt">
-  <h3 id="bt">flowmind brain</h3>
-  <p style="margin:.25rem 0;color:var(--muted);font-size:.9rem">Stage: GEN_4_ACCREDITED · Carriers: Gemma 3B (local), Claude 3.5 Sonnet, GPT-4o · 184 invariants verified · Token #4902-CAS</p>
+  <h3 id="bt">FlowMind Cognitive Brain</h3>
+  <p style="margin:.35rem 0;color:var(--muted);font-size:.9rem">Stage: GEN_4_ACCREDITED &middot; Carriers: Gemma, Claude, GPT, Gemini, Cloudflare Workers AI</p>
   <ul>
-    <li><b>Cosmic Souls Of Sovereignty Inc. &amp; @new-world-arkitech</b><span>Genesis invariant reasoning engine, dialectic multi-agent consensus &amp; GitHub Actions CI/CD runtime.</span></li>
-    <li><b>NetworkX</b><span>Aric Hagberg and team. Fan-in/fan-out bottleneck scan.</span></li>
-    <li><b>Martin Kleppmann</b><span>Fencing tokens. Monotonic split-brain protection.</span></li>
-    <li><b>NATS JetStream</b><span>Derek Collison, Synadia. Zero-loss scratchpad bus.</span></li>
-    <li><b>AWS Firecracker</b><span>Firecracker team. 28 ms copy-on-write rollback.</span></li>
-    <li><b>Google Gemma Team</b><span>Compact 3B edge-native local inference carrier weights.</span></li>
+    <li><b>noetic-build</b><span>Repository maintainer, live GitHub Actions CI, and 9-layer PRR compliance.</span></li>
+    <li><b>Cosmic Souls Of Sovereignty Inc.</b><span>Original cognitive lineage specification &amp; multi-agent dialectic council.</span></li>
+    <li><b>Martin Kleppmann</b><span>Monotonic CAS fencing tokens preventing split-brain zombie writes.</span></li>
+    <li><b>Brandes, Hagberg &amp; PageRank</b><span>Exact betweenness centrality, Johnson cycles, and stochastic importance ranking.</span></li>
+    <li><b>RFC 6902 &amp; RFC 9457</b><span>Atomic JSON Patch state bus and standardized Problem Details HTTP errors.</span></li>
   </ul>
-  <p style="font-size:.88rem;color:var(--muted)">Every synthesized prompt carries this attribution, so the model’s reasoning credits the source of each pattern.</p>
-  <button class="btn" id="closeBrain">Close</button>
+  <button class="btn" id="closeBrain" type="button">Close</button>
 </dialog>
-<div id="toast" role="status"></div>
 
-<script>
-const gens=[
-["Gen 0","Repository archaeology","Mines Git history, intent tags (HACK, WORKAROUND, BUG_FIX) and churn hotspots, then compiles ASTs into call and dependency graphs with fan-in and fan-out analysis.","NetworkX authors (Aric Hagberg et al.), GitPython team"],
-["Gen 1","Deliberation council","Four investigative personas debate in three rounds: divergent theses, cross-critique, then quantitative trade-off matrices.","Pydantic (Samuel Colvin), Rich (Will McGugan)"],
-["Gen 2","Machine-readable directives","Verdicts compile into JSON task specs with ordered steps and invariant gates. The coding agent works in four phases: pre-flight invariant audit, AST context planning, code synthesis, post-mutation self-audit.","Pytest ecosystem, JSON Schema and RFC authors"],
-["Gen 3","A2A bench rotation","Three execution tiers with mid-game promotion. A state bus on NATS KV and Redis uses monotonic fencing tokens and RFC 6902 patches, and Firecracker snapshots roll back failed stints in about 28 ms.","Martin Kleppmann, Salvatore Sanfilippo, Derek Collison"],
-["Gen 4+","Cognitive brain","Tracks model evolution per generation and credits every learned invariant, heuristic and pattern to its source author, then injects that lineage into reasoning prompts. Runs on Gemma 3B, Claude 3.5, GPT-4o and Gemini 1.5.","Cosmic Souls Of Sovereignty Inc., Google Gemma team, Anthropic, OpenAI, open-source contributors"]];
-
-const credits=[
-["Cosmic Souls Of Sovereignty Inc.","@new-world-arkitech","Genesis invariant reasoning engine, multi-agent dialectic consensus & GitHub Actions runner.","flowmind . --repo-owner 'Cosmic Souls'","sovereignty cognitive brain invariant"],
-["Martin Kleppmann","Author, Designing Data-Intensive Applications","Monotonic fencing tokens that stop zombie agents from making split-brain changes.","fencing_token >= max_accepted_token","distributed consistency state bus"],
-["NetworkX project","Aric Hagberg, Dan Schult, Pieter Swart","Directed AST call and dependency graphs, cycle detection, fan-in and fan-out metrics.","nx.DiGraph()","graph dag topology python"],
-["NATS.io and Derek Collison","Synadia and CNCF","JetStream key-value buckets for asynchronous agent coordination.","NATS JetStream KV + revision CAS","synadia event broker"],
-["Salvatore Sanfilippo (antirez)","Creator of Redis","Sub-millisecond atomic compare-and-swap for bench swaps and shared ledgers.","FLOWMIND_STATE_BUS_BACKEND=redis","redis memory cas"],
-["Firecracker team","Amazon Web Services open source","Copy-on-write snapshots and roughly 28 ms rollback of failed stints over vsock.","sandbox_provider = firecracker_vsock","microvm aws sandbox isolation"],
-["Samuel Colvin and Pydantic","Pydantic and FastAPI ecosystem","Strictly typed schemas for archaeology, verdicts and RFC 6902 directives.","BaseModel + strict gates","validation types schema"],
-["Google Gemma team","Google DeepMind","Compact 3B open weights that run locally through Ollama, vLLM or SGLang.","flowmind --model-provider gemma","open model carrier local"],
-["Mermaid.js team","Knut Sveidqvist and community","Interactive architecture diagrams inside HTML audit reports.","flowmind --report-html audit.html","diagrams visual dag"],
-["RFC 6902 authors","Paul Bryan and Mark Nottingham (IETF)","Deterministic JSON Patch for atomic handoffs and timeout sync.",'{"op":"replace","path":"/ast/state"}',"json patch ietf standard"]];
-
-const personas={
-"Dr. Aris Vance":["Component topology and bottlenecks","Analyzes fan-in and fan-out density, pipeline bottlenecks and cyclic package dependencies on NetworkX AST graphs.","A single tight coupling in your core domain multiplies your blast radius. Decouple early, or suffer distributed state collapse.",[["Blast radius vigilance",98],["Fan-in / fan-out scrutiny",95],["Pragmatism and speed",45],["Dependency decoupling",92]]],
-"Elena Rostova":["Developer mental models","Reconstructs how developers thought: git archaeology, intent tags such as HACK and REFACTOR, and the compromises that built up over time.","Code is not just instructions for machines. It is the sedimented record of human compromises and trade-offs.",[["Cognitive archaeology",99],["Developer ergonomics",94],["Historical compromise detection",90],["Blast radius vigilance",70]]],
-"Kaelen Cross":["Architectural patterns and god classes","Finds structural drift, creeping god classes and antipatterns, and insists on strict interface protocols.","When one file takes on four domain responsibilities, it is no longer an adapter. It is a cognitive hazard.",[["Structural drift detection",96],["God-class decomposition",93],["Pattern purity",88],["Refactor feasibility",78]]],
-"Seraphina Locke":["Domain invariants and concurrency","Enforces non-negotiable domain boundaries, race hazards, fencing tokens and layer leaks.","No feature velocity justifies an invariant leak. Either the invariants hold on every path, or the build halts.",[["Invariant enforcement",100],["Concurrency race audit",97],["Tolerance for violations",0],["State bus integrity",95]]]};
-
-const spec={task_id:"TASK-VERDICT-SAMPLE_REPO-001",title:"Architectural Refactoring Spec: Targeted Invariant-Guarded Decoupling Strategy",architectural_invariants:[{id:"INV-001",rule:"Domain entities must not directly import or invoke database / storage adapters.",invariant_type:"IMPORT_RESTRICTION",enforcement_scope:"core.*",verification_heuristic:"Check AST imports of core modules for storage/db dependencies.",accredited_lineage:"Martin Kleppmann (Bounded Domain Adapters)"}],execution_directives:[{step_number:1,action_type:"CREATE_FILE",target_file:"core/interfaces.py",target_symbol:"ExecutionProtocol",instruction:"Define a clean abstraction protocol 'ExecutionProtocol' with standard execute() method.",preconditions:["Repository path exists"],postconditions:["File 'core/interfaces.py' exists and exports ExecutionProtocol"],diff_strategy:"NEW_MODULE"}],verification_gates:[{gate_id:"GATE-01",gate_name:"AST Syntax & Symbol Audit",gate_type:"AST_SYNTAX_CHECK",target:"all_mutated_files",criteria:"All modified and newly created files must compile to valid Python AST without syntax errors.",status:"PASSED"}]};
-
-const ci=`name: FlowMind Architectural Audit
-on:
-  pull_request:
-    branches: [ main, master ]
-permissions:
-  contents: read
-  pull-requests: write
-  issues: write
-jobs:
-  audit:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout Code
-        uses: actions/checkout@v4
-      - name: Run FlowMind Invariant Audit
-        uses: new-world-arkitech/RepoRewards@v1
-        with:
-          github-token: \${{ secrets.GITHUB_TOKEN }}
-          tier: auto
-          dry-run: true
-          fail-on-gates: true`;
-
-const $=id=>document.getElementById(id);
-const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
-
-$("gens").innerHTML=gens.map(g=>`<article class="gen"><div class="n">${g[0]}</div><div><h3>${g[1]}</h3><p>${g[2]}</p><div class="built"><b>Built on</b> ${g[3]}</div></div></article>`).join("");
-
-const rows=credits.map(c=>{const li=document.createElement("li");li.dataset.s=(c.join(" ")).toLowerCase();
-li.innerHTML=`<div><h3>${esc(c[0])}</h3><div class="who">${esc(c[1])}</div></div><p style="margin:0">${esc(c[2])}</p><div><code>${esc(c[3])}</code></div>`;$("ledger").append(li);return li});
-$("q").addEventListener("input",e=>{const v=e.target.value.toLowerCase().trim();let n=0;rows.forEach(r=>{const m=r.dataset.s.includes(v);r.hidden=!m;if(m)n++});$("none").hidden=n>0});
-
-function showPersona(name){
- document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-selected",b.textContent===name));
- const p=personas[name];
- $("persona").innerHTML=`<div><h3>${name}</h3><div class="role">${p[0]}</div><p style="margin:0">${p[1]}</p><blockquote>${p[2]}</blockquote></div><div>${p[3].map(t=>`<div class="trait"><div><span>${t[0]}</span><b>${t[1]}%</b></div><div class="bar"><i style="width:${t[1]}%"></i></div></div>`).join("")}</div>`;}
-Object.keys(personas).forEach(n=>{const b=document.createElement("button");b.textContent=n;b.setAttribute("role","tab");b.onclick=()=>showPersona(n);$("tabs").append(b)});
-showPersona("Dr. Aris Vance");
-
-/* =========================================================================
-   LIVE TELEMETRY & ZERO-LLM COACH REFLEX ENGINE
-   ========================================================================= */
-const roster = ["Coder-Alpha", "Coder-Beta", "Coder-Gamma", "Coder-Delta"];
-let liveState = {
-  active: true,
-  playerIdx: 0,
-  stint: 1,
-  fencingToken: 4902,
-  stintSteps: 6,
-  totalSteps: 24,
-  sRep: 1.0,
-  sStag: 0.91,
-  sCycle: 1.0,
-  sHealth: 0.935,
-  history: [0.96, 0.94, 0.95, 0.92, 0.93, 0.91, 0.94, 0.95, 0.935],
-  faultType: null, // "loop", "stag", "stint", null
-  swapTriggered: false
-};
-
-const chartCanvas = $("telemetryChart");
-const ctx = chartCanvas.getContext("2d");
-
-function resizeCanvas() {
-  const rect = chartCanvas.getBoundingClientRect();
-  chartCanvas.width = rect.width * (window.devicePixelRatio || 1);
-  chartCanvas.height = rect.height * (window.devicePixelRatio || 1);
-}
-window.addEventListener("resize", () => { resizeCanvas(); drawChart(); });
-resizeCanvas();
-
-function drawChart() {
-  const w = chartCanvas.width, h = chartCanvas.height;
-  ctx.clearRect(0, 0, w, h);
-  if (w <= 0 || h <= 0) return;
-
-  const padLeft = 40, padRight = 15, padTop = 15, padBottom = 25;
-  const plotW = w - padLeft - padRight;
-  const plotH = h - padTop - padBottom;
-
-  // Grid lines: 1.0, 0.5, 0.0
-  const isDark = document.documentElement.dataset.theme === "dark" || 
-    (window.matchMedia("(prefers-color-scheme: dark)").matches && document.documentElement.dataset.theme !== "light");
-  const gridColor = isDark ? "#2A3443" : "#D5DBD3";
-  const textColor = isDark ? "#9AA6B6" : "#5B6675";
-  const okColor = isDark ? "#4FC3A1" : "#17795E";
-  const badColor = isDark ? "#FF8A80" : "#B8322A";
-
-  ctx.strokeStyle = gridColor;
-  ctx.lineWidth = 1;
-  ctx.font = `${10 * (window.devicePixelRatio || 1)}px "JetBrains Mono", monospace`;
-  ctx.fillStyle = textColor;
-
-  [1.0, 0.5, 0.0].forEach(val => {
-    const y = padTop + plotH * (1 - val);
-    ctx.beginPath();
-    ctx.moveTo(padLeft, y);
-    ctx.lineTo(w - padRight, y);
-    ctx.stroke();
-    ctx.fillText(val.toFixed(1), 5, y + 4);
-  });
-
-  // Threshold marker line at 0.50
-  const y50 = padTop + plotH * 0.5;
-  ctx.save();
-  ctx.setLineDash([4, 4]);
-  ctx.strokeStyle = badColor;
-  ctx.lineWidth = 1.5;
-  ctx.beginPath();
-  ctx.moveTo(padLeft, y50);
-  ctx.lineTo(w - padRight, y50);
-  ctx.stroke();
-  ctx.restore();
-
-  // Draw history trajectory
-  const pts = liveState.history;
-  if (pts.length < 2) return;
-
-  ctx.beginPath();
-  pts.forEach((val, i) => {
-    const x = padLeft + (i / (pts.length - 1)) * plotW;
-    const y = padTop + plotH * (1 - Math.max(0, Math.min(1, val)));
-    if (i === 0) ctx.moveTo(x, y);
-    else ctx.lineTo(x, y);
-  });
-
-  ctx.strokeStyle = liveState.sHealth < 0.5 ? badColor : okColor;
-  ctx.lineWidth = 2.5 * (window.devicePixelRatio || 1);
-  ctx.stroke();
-
-  // Draw points
-  pts.forEach((val, i) => {
-    const x = padLeft + (i / (pts.length - 1)) * plotW;
-    const y = padTop + plotH * (1 - Math.max(0, Math.min(1, val)));
-    ctx.beginPath();
-    ctx.arc(x, y, (i === pts.length - 1 ? 5 : 2.5) * (window.devicePixelRatio || 1), 0, Math.PI * 2);
-    ctx.fillStyle = val < 0.5 ? badColor : okColor;
-    ctx.fill();
-  });
-}
-
-function appendLog(tag, tagClass, text) {
-  const container = $("terminalLogs");
-  const line = document.createElement("div");
-  line.className = "log-line";
-  const d = new Date();
-  const ts = d.toTimeString().split(" ")[0] + "." + String(d.getMilliseconds()).padStart(3, "0");
-  line.innerHTML = `<span class="ts">${ts}</span><span class="tag ${tagClass}">${tag}</span><span>${esc(text)}</span>`;
-  container.appendChild(line);
-  container.scrollTop = container.scrollHeight;
-}
-
-function updateHUD() {
-  const h = liveState.sHealth;
-  const isTrip = h < 0.5 || liveState.stintSteps >= 15;
-
-  $("hudHealth").textContent = h.toFixed(3);
-  $("hudHealth").className = "hud-val " + (isTrip ? "bad" : "ok");
-  $("barHealth").style.width = (Math.max(0, Math.min(1, h)) * 100) + "%";
-
-  $("hudRep").textContent = liveState.sRep.toFixed(3);
-  $("barRep").style.width = (liveState.sRep * 100) + "%";
-  $("hudRepColl").textContent = liveState.sRep === 1.0 ? "0 collisions" : (liveState.sRep < 0.4 ? "RETRY STORM" : "2 collisions");
-
-  $("hudStag").textContent = liveState.sStag.toFixed(3);
-  $("barStag").style.width = (liveState.sStag * 100) + "%";
-  $("hudStagSim").textContent = liveState.sStag < 0.85 ? "FAIL (>=0.85)" : "PASS (<0.85)";
-
-  $("hudPlayer").textContent = roster[liveState.playerIdx];
-  $("hudFencing").textContent = "#" + liveState.fencingToken;
-  $("hudStintSteps").textContent = `Step ${liveState.stintSteps} / 15`;
-  $("barStint").style.width = ((liveState.stintSteps / 15) * 100) + "%";
-
-  $("cardHealth").classList.toggle("alert", isTrip);
-  $("liveDot").classList.toggle("trip", isTrip);
-
-  if (isTrip) {
-    $("hudBadge").textContent = "SWAP TRIGGERED";
-    $("hudBadge").style.color = "var(--bad)";
-    $("hudDecision").textContent = "DISPATCH BENCH";
-    $("hudDecision").style.color = "var(--bad)";
-    $("liveStatusText").textContent = "SWAP TRIGGERED (<0.50)";
-  } else {
-    $("hudBadge").textContent = "NOMINAL";
-    $("hudBadge").style.color = "var(--ok)";
-    $("hudDecision").textContent = "RETAIN PLAYER";
-    $("hudDecision").style.color = "var(--ok)";
-    $("liveStatusText").textContent = "LIVE REFLEX STREAM";
-  }
-
-  drawChart();
-}
-
-function executeLiveTick() {
-  if (!liveState.active) return;
-
-  liveState.totalSteps++;
-  liveState.stintSteps++;
-
-  if (liveState.faultType === "loop") {
-    liveState.sRep = Math.max(0, liveState.sRep - 0.5);
-    appendLog("FAULT", "tag-swap", `Injected AST tool repetition: repeated hash sha256:d8a94b (S_rep -> ${liveState.sRep.toFixed(2)})`);
-  } else if (liveState.faultType === "stag") {
-    liveState.sStag = 0.0;
-    appendLog("FAULT", "tag-swap", `Injected thought stagnation: Bigram Jaccard similarity = 0.94 >= 0.85 (S_stag -> 0.00)`);
-  } else if (liveState.faultType === "stint") {
-    liveState.stintSteps = 15;
-    appendLog("FAULT", "tag-swap", `Stint boundary reached: step count = 15/15 (Continue-As-New quota exhausted)`);
-  } else {
-    // Normal nominal jitter (healthy between 0.88 and 0.98)
-    liveState.sRep = 1.0;
-    liveState.sStag = Math.min(1.0, 0.88 + Math.random() * 0.1);
-    liveState.sCycle = 1.0;
-  }
-
-  // Calculate Shealth
-  liveState.sHealth = parseFloat((0.40 * liveState.sRep + 0.35 * liveState.sStag + 0.25 * liveState.sCycle).toFixed(4));
-  liveState.history.push(liveState.sHealth);
-  if (liveState.history.length > 30) liveState.history.shift();
-
-  const isTrip = liveState.sHealth < 0.5 || liveState.stintSteps >= 15;
-
-  if (!isTrip) {
-    appendLog("REFLEX", "tag-ok", `Step ${liveState.totalSteps}: Shealth=${liveState.sHealth.toFixed(3)} (S_rep=${liveState.sRep.toFixed(2)}, S_stag=${liveState.sStag.toFixed(2)}) in 14.8 μs -> NOMINAL`);
-  } else {
-    // Immediate atomic substitution!
-    const oldPlayer = roster[liveState.playerIdx];
-    liveState.playerIdx = (liveState.playerIdx + 1) % roster.length;
-    const newPlayer = roster[liveState.playerIdx];
-    const oldToken = liveState.fencingToken;
-    liveState.fencingToken++;
-    liveState.stint++;
-    const oldSteps = liveState.stintSteps;
-    liveState.stintSteps = 1;
-
-    appendLog("SWAP", "tag-swap", `CRITICAL: Shealth=${liveState.sHealth.toFixed(3)} < 0.50 (or steps=${oldSteps}). Triggering bench substitution.`);
-    appendLog("FENCE", "tag-coach", `Monotonic CAS Fencing: #${oldToken} -> #${liveState.fencingToken} (Split-brain prevented)`);
-    appendLog("COW", "tag-state", `Firecracker CoW snapshot rollback completed in ~27.4 ms over vsock.`);
-    appendLog("PATCH", "tag-state", `State Coach emitted RFC 6902 Patch: [add /verified_milestones/-, add /dead_ends_log/-]`);
-    appendLog("ROSTER", "tag-ok", `Substituted: ${oldPlayer} -> ${newPlayer} (Warm bench with 1-hr KV cache handoff)`);
-
-    // Reset faults after triggering swap
-    liveState.faultType = null;
-    liveState.sRep = 1.0;
-    liveState.sStag = 0.92;
-    liveState.sCycle = 1.0;
-    liveState.sHealth = 0.942;
-    liveState.history.push(liveState.sHealth);
-  }
-
-  updateHUD();
-}
-
-// Start telemetry stream loop (1.8s cadence)
-let streamTimer = setInterval(executeLiveTick, 1800);
-
-// Initialize with sample logs
-appendLog("SYSTEM", "tag-state", "FlowMind Zero-LLM Coach reflex runtime online.");
-appendLog("STATE_BUS", "tag-coach", "RFC 6902 state bus connected: NATS KV bucket 'flowmind-state'.");
-appendLog("ROSTER", "tag-ok", "Active stint #1: Coder-Alpha with 1-hour KV-cache breakpoint.");
-updateHUD();
-
-// Chaos buttons
-$("injectLoopBtn").onclick = () => {
-  liveState.faultType = "loop";
-  executeLiveTick();
-};
-$("injectStagBtn").onclick = () => {
-  liveState.faultType = "stag";
-  executeLiveTick();
-};
-$("forceStintBtn").onclick = () => {
-  liveState.faultType = "stint";
-  executeLiveTick();
-};
-$("restoreNominalBtn").onclick = () => {
-  liveState.faultType = null;
-  liveState.sRep = 1.0;
-  liveState.sStag = 0.92;
-  liveState.sCycle = 1.0;
-  liveState.sHealth = 0.942;
-  appendLog("RESET", "tag-ok", "Nominal state restored. Agent telemetry healthy.");
-  updateHUD();
-};
-$("pauseStreamBtn").onclick = (e) => {
-  liveState.active = !liveState.active;
-  e.target.textContent = liveState.active ? "⏸️ Pause" : "▶️ Resume";
-  $("livePill").style.opacity = liveState.active ? "1" : "0.5";
-};
-$("clearLogsBtn").onclick = () => {
-  $("terminalLogs").innerHTML = "";
-};
-
-// Check if local FlowMind daemon is running (http://localhost:8000)
-async function checkLocalDaemon() {
-  try {
-    const res = await fetch("http://localhost:8000/v1/brain", { signal: AbortSignal.timeout(1500) });
-    if (res.ok) {
-      appendLog("DAEMON", "tag-ok", "Connected to local FlowMind daemon (http://localhost:8000). Piping live AST execution!");
-      $("liveStatusText").textContent = "LOCAL DAEMON CONNECTED";
-      if ($("connectLocalBtn")) {
-        $("connectLocalBtn").textContent = "🟢 Engine Connected";
-      }
-    }
-  } catch (e) {
-    // Expected when user is viewing statically on GitHub Pages without local server
-  }
-}
-checkLocalDaemon();
-
-if ($("connectLocalBtn")) {
-  $("connectLocalBtn").onclick = async () => {
-    appendLog("DAEMON", "tag-coach", "Probing local FlowMind engine at http://localhost:8000...");
-    try {
-      const res = await fetch("http://localhost:8000/v1/health", { signal: AbortSignal.timeout(2000) });
-      if (res.ok) {
-        const data = await res.json();
-        appendLog("DAEMON", "tag-ok", `Successfully connected to FlowMind engine! (Active workflows: ${data.active_workflows})`);
-        $("liveStatusText").textContent = "LOCAL ENGINE (127.0.0.1:8000)";
-        $("connectLocalBtn").textContent = "🟢 Engine Connected";
-        toast("Connected to FlowMind Engine at http://localhost:8000");
-      } else {
-        appendLog("DAEMON", "tag-swap", `Server returned HTTP ${res.status}. Falling back to simulator.`);
-      }
-    } catch (e) {
-      appendLog("DAEMON", "tag-state", "Local server not reachable at http://localhost:8000. Start it via 'flowmind serve'. Running autonomous simulation.");
-      toast("No local engine found at localhost:8000. Running simulator mode.");
-    }
-  };
-}
-
-/* =========================================================================
-   MANUAL FORMULA SANDBOX
-   ========================================================================= */
-function sim(){
- const r=+$("rep").value,s=+$("stag").value,c=+$("cyc").value,n=+$("stp").value;
- $("v-rep").textContent=r.toFixed(2);$("v-stag").textContent=s.toFixed(2);$("v-cyc").textContent=c.toFixed(2);$("v-stp").textContent=n+" / 15";
- const h=.4*r+.35*s+.25*c,trip=h<.5||n>=15;
- $("score").textContent=h.toFixed(3);$("fill").style.width=(h*100)+"%";
- $("sim").classList.toggle("trip",trip);
- $("status").textContent=trip?(n>=15&&h>=.5?"Stint limit reached. Running the four-step swap now.":"Health is below 0.50. Running the four-step swap now."):"Healthy. The agent stays in Tier 2 and no swap is needed.";
-}
-document.querySelectorAll("#sim input").forEach(i=>i.addEventListener("input",sim));
-sim();
-
-$("json").textContent=JSON.stringify(spec,null,2);
-
-/* =========================================================================
-   WHAT WE LEARNED: RETROSPECTIVE SELECTOR LOGIC
-   ========================================================================= */
-const RETRO_DATA = {
-  "adk-recipes": {
-    repo: "google/adk-recipes",
-    stage: "Stage 164 (FlowMind-v1.164.0-cognitive)",
-    creditOwner: "google (Google ADK Team)",
-    license: "Apache-2.0",
-    url: "audits/adk_recipes_audit.html",
-    summary: "During this session on 'adk-recipes', FlowMind analyzed 1,753 modules, 94,766 call boundaries, and 0 circular loops. The Multi-Agent Council reached unanimous consensus on: 'Targeted Invariant-Guarded Decoupling Strategy'.",
-    intent: "Engineered for enterprise modularity and pluggable vertical recipes. Developers prioritized strict component boundaries and clean single-responsibility packages, keeping the entire import graph acyclic despite massive scale.",
-    invariants: [
-      "[INV-001] Domain entities must not directly import or invoke database / storage adapters. (Scope: core.*)",
-      "[INV-002] State transitions must remain atomic and preserve immutability or lock protection. (Scope: services.*)",
-      "[INV-003] Public method signatures on caller interfaces must maintain backward compatibility. (Scope: api.*, services.*)"
-    ],
-    ruledOut: [
-      "Monolithic modernizer rewrite: Rejected by Council due to massive blast radius across 1,753 dependent callers.",
-      "In-place mutable monkeypatching: Rejected as it accumulates cognitive debt and masks underlying service coupling."
-    ],
-    takeaways: [
-      "Keep the component import graph acyclic—circular dependencies multiply bug surface areas exponentially.",
-      "Decouple domain business logic from database, network, and storage dependencies.",
-      "Always wrap shared hot-churn modules behind stable, backward-compatible protocols.",
-      "Preserve verified invariants with automated regression gates before merging code."
-    ],
-    milestones: [
-      "Zero AST circular import loops verified across 94,766 call boundaries.",
-      "Decoupled ExecutionProtocol contract codified and accredited.",
-      "Automated invariant regression test suite validated in CI."
-    ]
-  },
-  "ludo-cli": {
-    repo: "Ludo-AI/ludo-cli",
-    stage: "Stage 180 (FlowMind-v1.180.0-cognitive)",
-    creditOwner: "Ludo-AI",
-    license: "MIT",
-    url: "audits/ludo_cli_audit.html",
-    summary: "FlowMind analyzed Ludo AI CLI for human game developers and autonomous coding agents (Cursor, Claude Code, Gemini CLI), mapping 128 call boundaries across game asset generation, sprite sheet slicing, and physics collider tools.",
-    intent: "Bridging generative AI with deterministic game engine pipelines. Built for instant offline local asset manipulation (Godot, Unity, Phaser) combined with asynchronous cloud generation APIs.",
-    invariants: [
-      "[INV-001] Offline toolbox operations (spritesheets, colliders, audio) must function with zero cloud network dependencies.",
-      "[INV-002] Generated game assets must conform to engine-specific coordinate and pivot conventions without lossy distortion."
-    ],
-    ruledOut: [
-      "Online-only processing: Rejected to guarantee full offline developer productivity for game asset utilities.",
-      "Engine-locked proprietary formats: Rejected in favor of open standard JSON/PNG exports for Godot, Unity, and Phaser."
-    ],
-    takeaways: [
-      "Offline-first utility tooling builds immense trust with developers and autonomous coding agents.",
-      "Clear separation between local compute tasks and remote AI generation prevents pipeline blocking."
-    ],
-    milestones: [
-      "128 call graph boundaries and game asset pipelines analyzed with 0 cyclic dependencies.",
-      "Game asset pipeline invariants accredited into Cognitive Brain."
-    ]
-  },
-  "thealgorithms": {
-    repo: "TheAlgorithms/Python",
-    stage: "Stage 165 (FlowMind-v1.165.0-cognitive)",
-    creditOwner: "TheAlgorithms",
-    license: "MIT",
-    url: "audits/thealgorithms_python_audit.html",
-    summary: "FlowMind analyzed 1,602 scanned modules, 20,264 call graph boundaries, and 0 dependency cycles across the world's largest open-source algorithm repository (225k+ stars).",
-    intent: "Pure pedagogical clarity and self-contained algorithmic isolation. Each algorithm is structured as an independent module with zero cross-file spaghetti coupling.",
-    invariants: [
-      "[INV-001] Algorithm implementations must remain pure and free from hidden stateful global mutations.",
-      "[INV-002] Complexity and test vectors must be verifiable via deterministic doctests/pytests."
-    ],
-    ruledOut: [
-      "Coupled helper libraries: Ruled out to maintain single-file copy-paste accessibility for learners.",
-      "Monolithic mega-modules: Ruled out to preserve atomic benchmark and testing granularity."
-    ],
-    takeaways: [
-      "Isolated, self-contained modules scale cleanly even across thousands of contributors.",
-      "Strict acyclic module design prevents hidden regressions and makes automated auditing instantaneous."
-    ],
-    milestones: [
-      "1,602 modules and 20,264 boundaries mapped with 0 cyclic dependencies.",
-      "Conway author entropy indexed across sort benchmarks and GCD hubs."
-    ]
-  },
-  "kubernetes": {
-    repo: "kubernetes/kubernetes",
-    stage: "Stage 179 (FlowMind-v1.179.0-cognitive)",
-    creditOwner: "kubernetes",
-    license: "Apache-2.0",
-    url: "audits/kubernetes_audit.html",
-    summary: "FlowMind mined the core scheduling architecture of Kubernetes (128k+ stars), mapping client-go interfaces, controller reconcile loops, and container orchestration invariants.",
-    intent: "Level-triggered declarative reconciliation. The mental model treats desired state as an invariant: controllers continuously reconcile actual cluster state toward desired spec without assumptions about step-by-step state history.",
-    invariants: [
-      "[INV-001] Controller loops must be idempotent and level-triggered, never edge-triggered.",
-      "[INV-002] API machinery must enforce strict backward compatibility across schema group versions."
-    ],
-    ruledOut: [
-      "Synchronous blocking RPCs inside reconcile loops: Ruled out to avoid distributed controller deadlocks.",
-      "State caching without informers: Ruled out to prevent split-brain cache drift."
-    ],
-    takeaways: [
-      "Level-triggered reconciliation is the ultimate defense against network partitions and ephemeral node crashes.",
-      "Strict API version gating (v1alpha1 -> v1beta1 -> v1) guarantees multi-year cluster upgrade safety."
-    ],
-    milestones: [
-      "Mapped core staging controller boundaries and kubectl translation paths.",
-      "Codified level-triggered reconciliation invariant into Cognitive Brain."
-    ]
-  },
-  "rust": {
-    repo: "rust-lang/rust",
-    stage: "Stage 178 (FlowMind-v1.178.0-cognitive)",
-    creditOwner: "rust-lang",
-    license: "Apache-2.0 / MIT",
-    url: "audits/rust_audit.html",
-    summary: "FlowMind scanned 44 core compiler & standard library modules and 3,736 call boundaries in the official Rust compiler repository (121k+ stars).",
-    intent: "Zero-cost abstractions with fearless concurrency and memory safety. The compiler architecture optimizes for query-based compilation (rustc_middle, rustc_query_system) and deterministic borrow verification.",
-    invariants: [
-      "[INV-001] Memory safety invariants must hold without a runtime garbage collector.",
-      "[INV-002] Incremental compilation queries must be purely functional and cacheable."
-    ],
-    ruledOut: [
-      "Unsound lifetime elisions in standard library: Ruled out to prevent memory corruption vectors.",
-      "Ad-hoc AST traversal in place of structured compiler query passes: Ruled out to enable fine-grained incremental builds."
-    ],
-    takeaways: [
-      "Query-based architectures turn massive compilers into fast, reactive incremental engines.",
-      "Strict ownership semantics at the language level eliminate entire classes of concurrent data races."
-    ],
-    milestones: [
-      "44 modules and 3,736 call graph boundaries mapped with zero circular loops.",
-      "Compiled zero-cost abstraction directives accredited into Cognitive Brain."
-    ]
-  },
-  "fastai": {
-    repo: "fastai/fastai",
-    stage: "Stage 170 (FlowMind-v1.170.0-cognitive)",
-    creditOwner: "fastai",
-    license: "Apache-2.0",
-    url: "audits/fastai_audit.html",
-    summary: "FlowMind analyzed 94 modules and 6,836 call graph boundaries in fastai (28k+ stars), auditing computer vision, NLP, and tabular deep learning pipelines.",
-    intent: "Layered deep learning abstractions making state-of-the-art neural networks approachable while retaining low-level PyTorch customizability.",
-    invariants: [
-      "[INV-001] DataBlock API transformations must preserve reproducibility across GPU/CPU device transitions.",
-      "[INV-002] Learner callbacks must maintain atomic cancellation without corrupting optimizer weight tensors."
-    ],
-    ruledOut: [
-      "Rigid opinionated wrappers that conceal PyTorch internals: Ruled out to support research customization.",
-      "Synchronous data loading bottlenecks: Ruled out to maintain continuous GPU tensor saturation."
-    ],
-    takeaways: [
-      "Composable callbacks are superior to class inheritance for extending training loops.",
-      "Expressive mid-level APIs accelerate developer velocity without sacrificing low-level control."
-    ],
-    milestones: [
-      "Mapped 6,836 call boundaries across vision, text, and distributed training modules.",
-      "Codified reproducible tensor pipeline invariants into Cognitive Brain."
-    ]
-  },
-  "simplex-chat": {
-    repo: "simplex-chat/simplex-chat",
-    stage: "Stage 177 (FlowMind-v1.177.0-cognitive)",
-    creditOwner: "simplex-chat",
-    license: "AGPL-3.0",
-    url: "audits/simplex_chat_audit.html",
-    summary: "FlowMind scanned 25 modules and 1,668 call boundaries in SimpleX Chat (19.6k+ stars), investigating zero-identifier privacy messaging in Haskell.",
-    intent: "Eliminate metadata leakage by eradicating user identifiers altogether. SimpleX replaces global user IDs with simplex (unidirectional) message queues.",
-    invariants: [
-      "[INV-001] No persistent user identifier or public key profile may be exposed to transport relays.",
-      "[INV-002] Forward secrecy must be re-negotiated per unidirectional communication queue."
-    ],
-    ruledOut: [
-      "Centralized user registry: Ruled out completely to prevent graph metadata correlation attacks.",
-      "Shared bidirectional session keys: Ruled out in favor of distinct isolated simplex queues."
-    ],
-    takeaways: [
-      "Eliminating identifiers at the architectural level is infinitely safer than encrypting identifiers.",
-      "Unidirectional queue topologies fundamentally disrupt surveillance and traffic correlation."
-    ],
-    milestones: [
-      "1,668 call boundaries audited across client and server relay protocols.",
-      "Unidirectional queue invariant accredited into Cognitive Brain."
-    ]
-  },
-  "tailwindcss": {
-    repo: "tailwindlabs/tailwindcss",
-    stage: "Stage 175 (FlowMind-v1.175.0-cognitive)",
-    creditOwner: "tailwindlabs",
-    license: "MIT",
-    url: "audits/tailwindcss_audit.html",
-    summary: "FlowMind investigated the Tailwind CSS compiler and utility engine (98k+ stars), auditing its AST parser, JIT candidate extraction, and design system engine.",
-    intent: "On-demand JIT compilation for modern web styling. The engine treats CSS classes as a compile-time grammar, scanning source templates and generating minimal production stylesheets in microseconds.",
-    invariants: [
-      "[INV-001] Candidate class scanner must never crash or block on arbitrary template syntax.",
-      "[INV-002] Generated utility rules must preserve deterministic cascade order regardless of appearance order in source."
-    ],
-    ruledOut: [
-      "Full-stylesheet runtime bundling: Ruled out in favor of zero-overhead build-time JIT parsing.",
-      "Order-dependent utility generation: Ruled out to avoid brittle CSS specificity bugs."
-    ],
-    takeaways: [
-      "Deterministic sort ordering is essential when generating dynamic utility styles.",
-      "Fast regex-free AST candidate scanning keeps hot-reloading response times well below 10ms."
-    ],
-    milestones: [
-      "Monorepo packages and compiler candidate extractors analyzed.",
-      "Deterministic cascade invariants accredited into Cognitive Brain."
-    ]
-  },
-  "omni3": {
-    repo: "The-Arkitech/OMNI-3",
-    stage: "Stage 157 (FlowMind-v1.157.0-cognitive)",
-    creditOwner: "The-Arkitech (Michael Scott)",
-    license: "Proprietary / Signature Encapsulated",
-    url: "audits/the_arkitech_omni3_audit.html",
-    summary: "During this session on 'OMNI-3', FlowMind mined 9 commits, 42 call boundaries, and verified cryptographic signature encapsulation. The Council synthesized a zero-mock execution invariant strategy.",
-    intent: "Protect, Preserve, Prosper. Developers designed a security-first system where cryptographic state and signature verification are immutable primitives, preventing unauthorized state corruption.",
-    invariants: [
-      "[INV-001] Cryptographic signatures and encapsulated blocks must verify before executing state mutations.",
-      "[INV-002] Domain entities must not bypass encryption or expose raw secrets to downstream adapters.",
-      "[INV-003] Public method signatures on caller interfaces must maintain backward compatibility."
-    ],
-    ruledOut: [
-      "Mock-based signature bypass: Rejected to strictly preserve Zero-Mock execution principles.",
-      "Mutable in-memory state overrides: Rejected because mutating encapsulated blocks invalidates the signature tree."
-    ],
-    takeaways: [
-      "Cryptographic encapsulation eliminates subtle data-tampering vectors.",
-      "Never mock security boundaries in core execution pathways.",
-      "Uphold zero-mock testing to ensure verified behavior mirrors production reality."
-    ],
-    milestones: [
-      "Zero circular import loops detected.",
-      "Signature encapsulation invariants verified.",
-      "ExecutionProtocol interface codified."
-    ]
-  },
-  "beautifulos": {
-    repo: "The-Arkitech/_beautifulOS",
-    stage: "Stage 158 (FlowMind-v1.158.0-cognitive)",
-    creditOwner: "The-Arkitech (Michael Scott)",
-    license: "Open / Proprietary",
-    url: "audits/the_arkitech_beautifulos_audit.html",
-    summary: "During this session on '_beautifulOS', FlowMind mined 12 commits, zero dependency cycles, and analyzed bare-metal agentic operating system dispatch routines in Rust.",
-    intent: "Bare Metal Zero Knowledge Agentic Operating System. Developers aimed for absolute minimal overhead, deterministic memory allocation, and zero-knowledge verification at the bare-metal kernel level.",
-    invariants: [
-      "[INV-001] Agentic kernel dispatch loops must avoid unbounded memory allocation in the critical event path.",
-      "[INV-002] Cryptographic state verification must occur before register mutation.",
-      "[INV-003] Interface contracts between agent and kernel must preserve backward compatibility."
-    ],
-    ruledOut: [
-      "Heavy userspace abstractions: Ruled out to preserve zero-knowledge, bare-metal hardware efficiency.",
-      "Loose dynamic typing: Ruled out in favor of Rust's compile-time memory safety invariants."
-    ],
-    takeaways: [
-      "Bare-metal constraints produce exceptionally disciplined and predictable systems.",
-      "Single-author focus prevents Conway drift and keeps core architectures tightly cohesive."
-    ],
-    milestones: [
-      "Zero cyclic boundaries in agent dispatch modules.",
-      "Verified Rust kernel memory invariants."
-    ]
-  },
-  "firebase": {
-    repo: "firebase/firebase-tools",
-    stage: "Stage 159 (FlowMind-v1.159.0-cognitive)",
-    creditOwner: "firebase",
-    license: "MIT",
-    url: "audits/firebase_tools_audit.html",
-    summary: "FlowMind analyzed 30 commits across 5 churn hotspots, uncovering Conway author entropy (H=2.32) and temporal firefighting spirals (<=72h) in emulator and crashlytics commands.",
-    intent: "High-velocity distributed development across specialized Firebase platform teams. Rapid feature delivery drove concurrent patches across release changelogs and emulator hooks.",
-    invariants: [
-      "[INV-001] CLI argument parsers must maintain backward compatibility for existing CI/CD automation.",
-      "[INV-002] Local emulator processes must trap exit signals and release port bindings cleanly."
-    ],
-    ruledOut: [
-      "Breaking monolithic rewrite: Rejected by Council to protect millions of existing developer deploy scripts."
-    ],
-    takeaways: [
-      "High author entropy (H > 2.0) requires automated regression gates to prevent multi-team merge collisions.",
-      "Rapid release spirals (<=72h) signal reactive firefighting—stabilize core interfaces with backward-compatible facades."
-    ],
-    milestones: [
-      "Identified and isolated emulator churn hotspots.",
-      "Established stable facade abstraction around high-entropy modules."
-    ]
-  },
-  "pocketbase": {
-    repo: "pocketbase/pocketbase",
-    stage: "Stage 160 (FlowMind-v1.160.0-cognitive)",
-    creditOwner: "pocketbase",
-    license: "MIT",
-    url: "audits/pocketbase_audit.html",
-    summary: "FlowMind mined 30 commits with uniform single-maintainer author entropy (H=0.00), zero circular imports, and zero firefighting bursts in an embedded Go & SQLite architecture.",
-    intent: "Designed by Gani Georgiev for maximum simplicity, zero external runtime dependencies, and instant portable deployment.",
-    invariants: [
-      "[INV-001] SQLite database connections must enforce WAL-mode concurrency.",
-      "[INV-002] Database schema migrations must remain idempotent across restarts."
-    ],
-    ruledOut: [
-      "Distributed microservices split: Ruled out to preserve single-binary simplicity."
-    ],
-    takeaways: [
-      "Single-maintainer discipline can dramatically outpace distributed teams by eliminating communication overhead.",
-      "Embedded SQLite removes entire classes of distributed network failure modes."
-    ],
-    milestones: [
-      "Zero dependency cycles verified.",
-      "Perfect Conway cohesion (H=0.00) documented."
-    ]
-  },
-  "supabase": {
-    repo: "supabase/supabase",
-    stage: "Stage 162 (FlowMind-v1.162.0-cognitive)",
-    creditOwner: "supabase",
-    license: "Apache-2.0",
-    url: "audits/supabase_audit.html",
-    summary: "FlowMind mapped 60 call graph boundaries across Studio UI, database client hooks, and cloud adapters, diagnosing Conway author entropy H=1.58.",
-    intent: "The open-source Firebase alternative. Developers orchestrated a multi-language monorepo (Next.js, Elixir, Go, PostgreSQL) prioritizing rapid cloud parity with proprietary platforms.",
-    invariants: [
-      "[INV-001] Studio UI state must not bypass PostgreSQL Row-Level Security (RLS) policies.",
-      "[INV-002] Public API interfaces must maintain backward compatibility across major Postgres releases."
-    ],
-    ruledOut: [
-      "Splitting the monorepo: Ruled out to avoid fragmented cross-package version synchronization."
-    ],
-    takeaways: [
-      "Standardize on open protocols (PostgreSQL, SQL) to eliminate proprietary vendor lock-in.",
-      "Monorepos require clear package boundary isolation to prevent UI churn from leaking into database services."
-    ],
-    milestones: [
-      "60 call graph boundaries mapped across studio services.",
-      "Decoupled cloud provider adapters established."
-    ]
-  }
-};
-
-function selectRetro(key, btn) {
-  const d = RETRO_DATA[key];
-  if (!d) return;
-
-  // Update button active state
-  document.querySelectorAll("#retroTabs button").forEach(b => {
-    b.classList.remove("primary");
-    b.setAttribute("aria-selected", "false");
-  });
-  if (btn) {
-    btn.classList.add("primary");
-    btn.setAttribute("aria-selected", "true");
-  }
-
-  const container = $("retroContainer");
-  if (!container) return;
-
-  container.innerHTML = `
-    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem;border-bottom:1px solid var(--line);padding-bottom:1rem">
-      <div>
-        <h3 style="font-size:1.45rem;margin:0 0 .3rem 0">${d.repo}</h3>
-        <span class="mono" style="font-size:.78rem;color:var(--muted)">${d.stage} &bull; Author: <strong style="color:var(--ink)">${d.creditOwner}</strong> (${d.license})</span>
-      </div>
-      <a href="${d.url}" class="btn sm" target="_blank" style="text-decoration:none">📊 Open Full Interactive Audit Report</a>
-    </div>
-
-    <!-- EXECUTIVE SUMMARY -->
-    <div style="background:var(--code);border-left:4px solid var(--accent);border-radius:0 6px 6px 0;padding:1.15rem;margin-bottom:1.25rem">
-      <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);font-weight:700;margin-bottom:.35rem">📌 Executive Retrospective Summary</div>
-      <div style="font-size:.95rem;line-height:1.6;color:var(--ink)">${d.summary}</div>
-    </div>
-
-    <!-- DEVELOPER INTENT -->
-    <div style="background:var(--code);border-left:4px solid var(--ok);border-radius:0 6px 6px 0;padding:1.15rem;margin-bottom:1.75rem">
-      <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--ok);font-weight:700;margin-bottom:.35rem">🧠 Developer Mental Model & Mindset Uncovered</div>
-      <div style="font-size:.95rem;line-height:1.6;color:var(--ink)">${d.intent}</div>
-    </div>
-
-    <!-- TWO-COLUMN GRID: INVARIANTS & LESSONS vs DEAD ENDS & MILESTONES -->
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;margin-bottom:1.5rem">
-      <div>
-        <h4 style="font-size:1.05rem;color:var(--ink);margin-bottom:.65rem;display:flex;align-items:center;gap:.4rem">🛡️ Non-Negotiable Invariants Established</h4>
-        <ul style="padding-left:1.25rem;margin:0 0 1.25rem 0;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.45rem">
-          ${d.invariants.map(inv => `<li style="color:var(--ink)"><code class="mono" style="font-size:.8rem;background:rgba(143,163,255,.1);color:var(--accent);padding:.15rem .35rem;border-radius:3px">${inv}</code></li>`).join("")}
-        </ul>
-
-        <h4 style="font-size:1.05rem;color:var(--ink);margin-bottom:.65rem;display:flex;align-items:center;gap:.4rem">💡 Top Engineering Lessons for the Team</h4>
-        <ol style="padding-left:1.25rem;margin:0;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.45rem">
-          ${d.takeaways.map(t => `<li style="color:var(--ink)"><span style="color:var(--ink)">${t}</span></li>`).join("")}
-        </ol>
-      </div>
-
-      <div>
-        <h4 style="font-size:1.05rem;color:var(--ink);margin-bottom:.65rem;display:flex;align-items:center;gap:.4rem">🚫 Approaches Ruled Out (Council Dead Ends)</h4>
-        <ul style="padding-left:1.25rem;margin:0 0 1.25rem 0;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.45rem">
-          ${d.ruledOut.map(ro => `<li style="color:var(--bad)">${ro}</li>`).join("")}
-        </ul>
-
-        <h4 style="font-size:1.05rem;color:var(--ink);margin-bottom:.65rem;display:flex;align-items:center;gap:.4rem">🎯 Verified Milestones Achieved</h4>
-        <ul style="padding-left:1.25rem;margin:0;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.45rem">
-          ${d.milestones.map(ms => `<li style="color:var(--ok)">${ms}</li>`).join("")}
-        </ul>
-      </div>
-    </div>
-  `;
-}
-
-// Initialize with adk-recipes on page load
-selectRetro("adk-recipes", document.querySelector("#retroTabs button"));
-
-let tt;function toast(m){const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("show"),2400)}
-function copy(text,msg){const a=document.createElement("textarea");a.value=text;a.style.cssText="position:fixed;left:-9999px";document.body.append(a);a.select();let ok=false;try{ok=document.execCommand("copy")}catch(e){}a.remove();toast(ok?msg:"Copy failed. Select the text and copy it manually.")}
-$("ciBtn").onclick=()=>copy(ci,"GitHub Actions workflow copied");
-$("specBtn").onclick=()=>copy($("json").textContent,"Directive spec copied");
-$("brainBtn").onclick=()=>$("brain").showModal();
-$("closeBrain").onclick=()=>$("brain").close();
-$("brain").addEventListener("click",e=>{if(e.target===$("brain"))$("brain").close()});
-</script>
-
-
-</body></html>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

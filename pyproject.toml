@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "flowmind"
 version = "1.180.0"
-description = "FlowMind: Autonomous Multi-Agent Cognitive Engine, Zero-LLM Coach, and Invariant-Guarded Refactoring"
+description = "FlowMind: Autonomous Multi-Agent Cognitive Engine, Deterministic Reflex Coach, and Invariant-Guarded Refactoring"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [

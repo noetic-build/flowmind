@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>FlowMind | Autonomous Multi-Agent Cognitive Engine &amp; 9-Layer PRR</title>
+  <meta name="description" content="FlowMind: Repository archaeology, 4-persona Deliberation Council, Deterministic Reflex Coach, 7 production gates, 9-layer PRR, Cloudflare Worker edge gateway, and CycloneDX 1.6 SBOM.">
+  <meta property="og:title" content="FlowMind | Autonomous Multi-Agent Cognitive Engine">
+  <meta property="og:description" content="Invariant-guarded multi-agent software archaeology, deliberation, and 9-layer Production Readiness Review.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/noetic-build/flowmind">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script src="./assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">
+      <span>FlowMind</span>
+      <span class="logo-badge">Cognitive Ledger</span>
+    </a>
+    <nav aria-label="Primary sections">
+      <a href="#telemetry">Reflex Telemetry</a>
+      <a href="#prr">9-Layer PRR</a>
+      <a href="#lineage">Lineage</a>
+      <a href="#credits">Credits</a>
+      <a href="#council">Council</a>
+      <a href="#simulator">Sandbox</a>
+      <a href="#spec">Spec</a>
+      <a href="https://github.com/noetic-build/flowmind/actions" target="_blank" rel="noopener">Actions CI</a>
+      <a href="https://github.com/noetic-build/flowmind" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+    <button class="btn" id="brainBtn" type="button">Inspect brain</button>
+  </div>
+</header>
+
+<main id="main-content">
+  <div id="top" class="wrap hero">
+    <h1>Invariant-guarded multi-agent engineering.</h1>
+    <p class="lede">FlowMind mines AST call graphs and Git history, convenes a 4-persona Deliberation Council, compiles schema-checked directives, enforces 7 production gates and a 9-layer PRR check under snapshot rollback, and credits every repository owner.</p>
+    <div class="actions">
+      <a class="btn primary" href="#telemetry">Live Reflex Telemetry</a>
+      <a class="btn" href="#prr">9-Layer PRR Matrix</a>
+      <a class="btn" href="https://github.com/noetic-build/flowmind" target="_blank" rel="noopener">View on GitHub</a>
+      <a class="btn" href="https://github.com/noetic-build/flowmind/actions" target="_blank" rel="noopener">Live CI Runs</a>
+    </div>
+    <dl class="stats">
+      <div><dt>9 / 9</dt><dd>PRR Layers Passed (ASVS L2)</dd></div>
+      <div><dt>7</dt><dd>Automated Code &amp; ESLint Gates</dd></div>
+      <div><dt>5</dt><dd>Carriers: Gemma, Claude, GPT, Gemini, Cloudflare AI</dd></div>
+      <div><dt>CDX 1.6</dt><dd>Signed SBOM &amp; Pre-Commit Guard</dd></div>
+    </dl>
+  </div>
+
+  <section id="telemetry">
+    <div class="wrap">
+      <div class="telemetry-header">
+        <div>
+          <h2>Deterministic Reflex Coach Telemetry</h2>
+          <p class="intro" style="margin-bottom:0">Microsecond post-turn reflex loop monitoring action repetition, Ruzicka Bigram Jaccard stagnation, and target oscillation, backed by Kleppmann CAS fencing and CoW rollback.</p>
+        </div>
+        <div class="endpoint-bar">
+          <label for="engineUrlInput" class="skip-link">Engine URL</label>
+          <input id="engineUrlInput" class="endpoint-input mono" type="url" value="http://127.0.0.1:8000" aria-label="FlowMind engine or Cloudflare Worker URL">
+          <button class="btn sm" id="connectLocalBtn" type="button">Connect Engine</button>
+          <div class="live-pill">
+            <div class="pulse-dot" id="liveDot"></div>
+            <span id="liveStatusText">BROWSER SIMULATION</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="formula mono">S_health = 0.40(S_rep) + 0.35(S_stag) + 0.25(S_cycle) &middot; Cutoff = 0.50 + Single-Axis Guardrails &middot; Stint Cap = 15</div>
+
+      <div class="hud-grid">
+        <div class="hud-card" id="cardHealth">
+          <div class="hud-label"><span>Composite S_health</span><span id="hudBadge" class="mono">NOMINAL</span></div>
+          <div class="hud-val ok" id="hudHealth">0.979</div>
+          <div class="hud-sub"><span>Reflex decision</span><span id="hudDecision" class="mono">RETAIN PLAYER</span></div>
+          <div class="hud-bar health"><i id="barHealth" style="width:97.9%"></i></div>
+        </div>
+
+        <div class="hud-card">
+          <div class="hud-label"><span>Tool Repetition (S_rep)</span><span class="mono">Window: 10</span></div>
+          <div class="hud-val" id="hudRep">1.000</div>
+          <div class="hud-sub"><span>Hash collisions</span><span id="hudRepColl" class="mono">0 collisions</span></div>
+          <div class="hud-bar"><i id="barRep" style="width:100%"></i></div>
+        </div>
+
+        <div class="hud-card">
+          <div class="hud-label"><span>Thought Stagnation (S_stag)</span><span class="mono">Ruzicka Jaccard</span></div>
+          <div class="hud-val" id="hudStag">0.940</div>
+          <div class="hud-sub"><span>Similarity cutoff</span><span id="hudStagSim" class="mono">PASS (&lt;0.85)</span></div>
+          <div class="hud-bar"><i id="barStag" style="width:94%"></i></div>
+        </div>
+
+        <div class="hud-card">
+          <div class="hud-label"><span>Active Stint / Fencing</span><span class="mono" id="hudPlayer">Coder-Alpha</span></div>
+          <div class="hud-val" id="hudFencing">#4902</div>
+          <div class="hud-sub"><span>Stint progress</span><span id="hudStintSteps" class="mono">Step 6 / 15</span></div>
+          <div class="hud-bar"><i id="barStint" style="width:40%"></i></div>
+        </div>
+      </div>
+
+      <div class="telemetry-viz">
+        <div class="chart-box">
+          <div class="chart-head">
+            <b>S_health Trajectory (Last 30 Turns)</b>
+            <span class="mono" style="color:var(--muted)">Swap cutoff: 0.50</span>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="telemetryChart" aria-label="S_health trajectory chart"></canvas>
+          </div>
+        </div>
+
+        <div class="terminal-box">
+          <div class="terminal-head">
+            <span class="mono"><b>REFLEX TELEMETRY FEED</b></span>
+            <button class="btn sm" id="clearLogsBtn" type="button">Clear</button>
+          </div>
+          <div class="terminal-logs" id="terminalLogs" role="log" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div class="chaos-deck">
+        <div>
+          <b style="font-size:.9rem;display:block">Fault Injection &amp; Single-Axis Guardrail Testing</b>
+          <span style="font-size:.8rem;color:var(--muted)">Inject retry storms, thought stagnation, or stint boundaries to trigger atomic bench substitution</span>
+        </div>
+        <div class="chaos-actions">
+          <button class="btn sm danger" id="injectLoopBtn" type="button">Tool Loop (S_rep=0.0)</button>
+          <button class="btn sm danger" id="injectStagBtn" type="button">Stagnation (S_stag=0.0)</button>
+          <button class="btn sm danger" id="forceStintBtn" type="button">Stint Cap (15 Steps)</button>
+          <button class="btn sm primary" id="restoreNominalBtn" type="button">Nominal Flow</button>
+          <button class="btn sm" id="pauseStreamBtn" type="button">Pause</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="prr">
+    <div class="wrap">
+      <h2>9-Layer Production Readiness Review (PRR)</h2>
+      <p class="intro">Built from normative 2025–2026 standards: OWASP ASVS 5.0.0, OWASP Top 10:2025, RFC 9457, W3C Trace Context, CycloneDX 1.6 SBOM, Five DORA Metrics, and Google SRE multi-window SLO burn-rate alerting.</p>
+      <div class="grid-cards" id="prrGrid"></div>
+    </div>
+  </section>
+
+  <section id="lineage">
+    <div class="wrap">
+      <h2>From call graphs to an accredited cognitive brain</h2>
+      <p class="intro">Five architectural generations combining deterministic graph theory, multi-agent deliberation, production static gates, and Cloudflare Workers edge execution.</p>
+      <div id="gens"></div>
+    </div>
+  </section>
+
+  <section id="credits">
+    <div class="wrap">
+      <h2>Accredited Maintainers &amp; Foundational Projects</h2>
+      <p class="intro">FlowMind persists repository owner attribution inside <code>.flowmind/brain.json</code> and injects lineage context into reasoning prompts.</p>
+      <label for="q" class="skip-link">Search credits</label>
+      <input class="search" id="q" type="search" placeholder="Search authors, projects, or capabilities" aria-label="Search credits">
+      <ul class="ledger" id="ledger"></ul>
+      <p id="none" hidden style="color:var(--muted)">No credits match that search.</p>
+    </div>
+  </section>
+
+  <section id="council">
+    <div class="wrap">
+      <h2>4-Persona Deliberation Council</h2>
+      <p class="intro">Four specialized personas debate across three rounds: divergent theses, cross-critique ruling out dead ends, and a data-driven trade-off matrix.</p>
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div class="persona" id="persona" role="tabpanel"></div>
+    </div>
+  </section>
+
+  <section id="simulator">
+    <div class="wrap">
+      <h2>Mathematical Formula Sandbox</h2>
+      <p class="intro">Explore the exact weights, continuous stagnation curve, and single-axis guardrails governing bench rotation.</p>
+      <div class="sim" id="sim">
+        <div>
+          <div class="ctl"><label for="rep">Repetition score (S_rep) <span id="v-rep">0.85</span></label><input type="range" id="rep" min="0" max="1" step="0.05" value="0.85"><small>1.0 means full action diversity; 0.0 triggers RETRY_STORM.</small></div>
+          <div class="ctl"><label for="stag">Stagnation score (S_stag) <span id="v-stag">0.90</span></label><input type="range" id="stag" min="0" max="1" step="0.05" value="0.90"><small>Continuous curve 1 - (sim / 0.85)^2; 0.0 at Jaccard &gt;= 0.85.</small></div>
+          <div class="ctl"><label for="cyc">Cycle freedom (S_cycle) <span id="v-cyc">0.80</span></label><input type="range" id="cyc" min="0" max="1" step="0.05" value="0.80"><small>Detects period-2/3/4 target oscillation loops.</small></div>
+          <div class="ctl"><label for="stp">Steps in this stint <span id="v-stp">7 / 15</span></label><input type="range" id="stp" min="1" max="20" step="1" value="7"><small>Forced bench rotation at 15 steps or 12,000 tokens.</small></div>
+        </div>
+        <div>
+          <div class="mono" style="font-size:.8rem;color:var(--muted)">Agent health</div>
+          <div class="score" id="score">0.855</div>
+          <div class="gauge" aria-hidden="true"><i id="fill" style="width:85.5%"></i><b></b></div>
+          <div style="font-size:.82rem;color:var(--muted)">Swap cutoff: S_health &lt; 0.50 or single-axis fault</div>
+          <p class="status" id="status" role="status"></p>
+          <ol class="steps">
+            <li>Increment monotonic CAS fencing token</li>
+            <li>Roll back dirty workspace via CoW snapshot</li>
+            <li>Commit RFC 6902 JSON Patch to state bus</li>
+            <li>Dispatch next warm roster player &amp; promote tier</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="spec">
+    <div class="wrap">
+      <div class="telemetry-header">
+        <div>
+          <h2>Machine-Readable Directive &amp; Gate Spec</h2>
+          <p class="intro" style="margin-bottom:0">Every council verdict compiles into a strict Pydantic v2 spec checked against all 7 verification gates.</p>
+        </div>
+        <button class="btn" id="specBtn" type="button">Copy spec</button>
+      </div>
+      <pre><code id="json"></code></pre>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap deploy">
+      <div>
+        <h2>Run locally, in CI, or on Cloudflare Workers</h2>
+        <p class="intro" style="margin-bottom:0">Run audits via CLI, launch the hardened local cockpit at <code>127.0.0.1:8000/dashboard</code>, or deploy the edge gateway via <code>cf deploy</code>.</p>
+      </div>
+      <pre><code># Run 7-gate self-audit + 9-layer PRR + CycloneDX 1.6 SBOM
+./flowmind-cli . --dry-run --fail-on-gates --prr --sbom bom.cdx.json
+
+# Start local cockpit (RFC 9457, W3C traceparent, nonce CSP)
+./flowmind-cli serve
+
+# Deploy Cloudflare Worker edge gateway
+cd worker &amp;&amp; cf deploy</code></pre>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <span>FlowMind &middot; Maintained by <a href="https://github.com/noetic-build/flowmind" target="_blank" rel="noopener">noetic-build</a></span>
+    <span>Attribution Lineage &middot; OWASP ASVS L2 &middot; CycloneDX 1.6 &middot; <a href="https://github.com/noetic-build/flowmind/actions" target="_blank" rel="noopener">GitHub Actions CI</a></span>
+  </div>
+</footer>
+
+<dialog id="brain" aria-labelledby="bt">
+  <h3 id="bt">FlowMind Cognitive Brain</h3>
+  <p style="margin:.35rem 0;color:var(--muted);font-size:.9rem">Stage: GEN_4_ACCREDITED &middot; Carriers: Gemma, Claude, GPT, Gemini, Cloudflare Workers AI</p>
+  <ul>
+    <li><b>noetic-build</b><span>Repository maintainer, live GitHub Actions CI, and 9-layer PRR compliance.</span></li>
+    <li><b>Cosmic Souls Of Sovereignty Inc.</b><span>Original cognitive lineage specification &amp; multi-agent dialectic council.</span></li>
+    <li><b>Martin Kleppmann</b><span>Monotonic CAS fencing tokens preventing split-brain zombie writes.</span></li>
+    <li><b>Brandes, Hagberg &amp; PageRank</b><span>Exact betweenness centrality, Johnson cycles, and stochastic importance ranking.</span></li>
+    <li><b>RFC 6902 &amp; RFC 9457</b><span>Atomic JSON Patch state bus and standardized Problem Details HTTP errors.</span></li>
+  </ul>
+  <button class="btn" id="closeBrain" type="button">Close</button>
+</dialog>
+
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
